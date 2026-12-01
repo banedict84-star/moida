@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-01 02:56 UTC",
+  "updated": "2026-12-01 21:50 UTC",
   "items": [
+    {
+      "source": "naver",
+      "press": "financialpost.co.kr",
+      "date": "2026.12.02",
+      "title": "[인사] 대법원",
+      "snippet": "법원공무원교육원 박종원 ▲ 수원지방법원·수원가정법원 안산지원 사무국장 김휘태 ▲ 대전가정법원 사무국장 남연화 ▲ 대전회생법원 사무국장 조현진 ▲ 대구지방법원 서부지원 사무국장 정진욱 ▲ 대구가정법원...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304411"
+    },
+    {
+      "source": "naver",
+      "press": "newsis.com",
+      "date": "2026.12.02",
+      "title": "[오늘의 주요일정]경기남부(12월2일 수요일)",
+      "snippet": "3시, 교육감·특수교사 타운홀 미팅, 남부청사 5층 대강당 ◇화성시 ▲오전 11시, 경기 서부권 문화관광협의회 제25차 정기회의, 안산산업역사박물관 ▲오후 2시, 중소기업지원자문단 정기총회, 수원과학대학교...",
+      "url": "https://www.newsis.com/view/NISX20261201_0003890157"
+    },
+    {
+      "source": "naver",
+      "press": "cstimes.com",
+      "date": "2026.12.02",
+      "title": "경기도교육청, 학교예술교육 성과 공유 및 미래형 도제교육 방향 모색",
+      "snippet": "경기도교육청이 2026년 학교예술교육 활성화 정책의 추진 결실을 나누고 2027년 정책 발전 방향을 모색하기 위해 12월 1일 안산 엠블던호텔에서 '2026 라스(RAS) 경기 학교예술교육 성과공유회'를 개최했다. □ 정책과...",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=730255"
+    },
+    {
+      "source": "naver",
+      "press": "chosun.com",
+      "date": "2026.12.02",
+      "title": "[인사] 대법원 외",
+      "snippet": "유승환▷법원공무원교육원 박종원▷수원지방법원·수원가정법원 안산지원 사무국장 김휘태▷대전가정법원 사무국장 남연화▷대전회생법원 사무국장 조현진▷대구지방법원 서부지원 사무국장 정진욱▷대구가정법원...",
+      "url": "https://www.chosun.com/national/people/2026/12/02/SKPIXZK5DFF6JCJOF3MFYX756M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+    },
+    {
+      "source": "naver",
+      "press": "nspna.com",
+      "date": "2026.12.01",
+      "title": "[송곳 질문]장윤정 경기도의원, 교원 AI 연수 현장 활용성과 보안 점검",
+      "snippet": "율곡·남부연수원 대상 2027년도 본예산 사업 실효성 확인 장윤정 경기도의원(더불어민주당, 안산3)이 지난달 30일 경기도교육청 2027년도 본예산 심사에서 직속 연수원의 AI 및 직무연수 운영 방식을 점검했다. 장 의원은...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=838601"
+    },
+    {
+      "source": "naver",
+      "press": "mygoyang.com",
+      "date": "2026.12.01",
+      "title": "화정역 울린 '산황산 숲 보전' 함성 \"직권취소 결단해야\"",
+      "snippet": "장윤정 고양시의원과 김해련 경기도의원, 골프장 증설 사업 취소 소송의 원고 측 법률대리인 류하경 변호사도 차례로 마이크를 잡고 산황산 보전의 당위성과 시의 책임 있는 대응을 주문했다. 시민사회가 목소리를 높이는...",
+      "url": "http://www.mygoyang.com/news/articleView.html?idxno=91493"
+    },
     {
       "source": "naver",
       "press": "asiatime.co.kr",
@@ -16,6 +64,70 @@
       "title": "산황산 골프장 증설 논란 재점화…시민들 \"숲 보전, 고양시가 결단해야...",
       "snippet": "이어 장윤정 고양시의원과 원고 측 변호사, 김해련 경기도의원 등도 산황산 보전의 필요성을 강조하고 고양시의 책임 있는 대응을 주문했다. 어린이들의 목소리로 전한 숲의 가치 문화제는 공연과 시민 참여 프로그램을...",
       "url": "https://www.ngonews.kr/news/articleView.html?idxno=244681"
+    },
+    {
+      "source": "google",
+      "press": "경기시사투데이",
+      "date": "2026.12.01",
+      "title": "장윤정 경기도의원, AI 기술 변화를 교원 연수에 제때 반영해야",
+      "snippet": "장윤정 경기도의원, AI 기술 변화를 교원 연수에 제때 반영해야 경기시사투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CbUxCZUE1M19fWVJaOE1QRG9OVXdwVUFQc3FnREtvdnpDZFRPVmVYODlmdi1Wc2lySm1TUTljMmxSMXNRNmc1TnMzT0YzYjZQbUltZmVVQkx2MGdmdVpVQ0IweGctSUF2RWc?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "전국매일신문",
+      "date": "2026.12.01",
+      "title": "장윤정 경기도의원, 최신 AI 기술 반영한 교원 연수 강화 주문",
+      "snippet": "장윤정 경기도의원, 최신 AI 기술 반영한 교원 연수 강화 주문 전국매일신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUcG9Vc3JMRjBNa25CQ3FBOWt3MnhvRTBBN1E3ZXNERkZLSTZOUWpUT0cwTUhoRjNkUlBVRFJGTWxsZ1VIMXVuek8yNEptaTlZdHVpbHI5eTBQck5rYk5qNDRUSkxqc1NzTlpjT0RB?oc=5"
+    },
+    {
+      "source": "naver",
+      "press": "gukjenews.com",
+      "date": "2026.12.01",
+      "title": "안산시, 위반건축물 양성화 사전 준비…12월 17일 특별조치법 시행",
+      "snippet": "이민근 안산시장은 조례 개정과 상담창구 운영을 준비해 대상 시민들의 양성화 절차 진행을 지원하겠다고 밝혔다. 문의는 안산시건축사회, 상록구 도시주택과, 단원구 도시주택과, 대부개발과에서 받는다.",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3769357"
+    },
+    {
+      "source": "naver",
+      "press": "topstarnews.net",
+      "date": "2026.12.01",
+      "title": "'생생정보' 서울 감잣국·경기 안산 붕어빵 맛집",
+      "snippet": "'독한 인생'에서는 경기 안산시 상록구에 위치한 '붕어의신'을 찾아간다. 두 차례 암 수술을 받은 뒤 붕어빵을 통해 다시 일어선 주인공의 삶을 소개한다. 겨울철 대표 간식인 붕어빵을 소재로 건강상의 어려움을 겪은...",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290565"
+    },
+    {
+      "source": "naver",
+      "press": "kyeonggi.com",
+      "date": "2026.12.01",
+      "title": "“학교 텃밭에서 기른 배추에요”… 안산 성포고, 김장으로 사랑을 전하...",
+      "snippet": "“처음 작은 배추 모종을 심을 때만 해도 이렇게 많은 이웃에게 도움을 줄 수 있을 줄 몰랐어요.” 안산... 이렇게 완성된 김치는 지난달 27일 학생들이 직접 상록구 성포동 행정복지센터를 찾아 전달했으며, 이후...",
+      "url": "https://www.kyeonggi.com/article/20261201580301"
+    },
+    {
+      "source": "naver",
+      "press": "joongangenews.com",
+      "date": "2026.12.01",
+      "title": "'생생정보' 독한 인생, 경기 안산 붕어빵에 담긴 재기의 이야기",
+      "snippet": "이날 방송에서 소개되는 곳은 경기 안산시 상록구에 위치한 '붕어의신'이다. 붕어빵을 소재로 한 이번 독한 인생 이야기의 주요 무대다. 이번 편의 주인공은 두 차례 암 수술을 받은 경험을 지니고 있다. 방송에서는...",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=567845"
+    },
+    {
+      "source": "naver",
+      "press": "viva100.com",
+      "date": "2026.12.01",
+      "title": "안산시 사동주민자치회, “행안부 우수사례 발표 대상 선정”…전국 12...",
+      "snippet": "경기 안산시 상록구 사동주민자치회가 행정안전부 주관한 ‘2026년 주민자치 우수사례 공모전’에서 서류와 인터뷰 심사를 통과해 전국 12개 사례발표 대상에 이름을 올렸다. 1일 사동 주민자치회에 따르면 해당...",
+      "url": "https://www.viva100.com/article/20261201500808"
+    },
+    {
+      "source": "naver",
+      "press": "newsclaim.co.kr",
+      "date": "2026.12.01",
+      "title": "안산시 위반건축물 한시적 양성화 추진",
+      "snippet": "운영을 차질 없이 준비해 대상 시민들이 양성화 절차를 원활하게 진행할 수 있도록 지원하겠다\"고 말했습니다. 관련 문의는 안산시건축사회, 상록구 도시주택과, 단원구 도시주택과, 대부개발과에서 할 수 있습니다.",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084927"
     },
     {
       "source": "naver",
@@ -51,6 +163,38 @@
     },
     {
       "source": "google",
+      "press": "경기뉴스미디어",
+      "date": "2026.12.01",
+      "title": "안산시 상록구, 2027년 지적재조사사업 실시계획 수립",
+      "snippet": "안산시 상록구, 2027년 지적재조사사업 실시계획 수립 경기뉴스미디어",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HNVRaN21VNzRHeTF6UDZZeHkyUHpkZWRQT25FUlVNVEtPZmxrNDk3SmxveHlnOVZwTTR1RWt2RS12dzRWckRfVTZrM3lkOEZKcDd1Yw?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "김포시민신문",
+      "date": "2026.12.01",
+      "title": "경기도의회 장윤정 의원, AI 기술 변화 및 교원 연수 방안 질의",
+      "snippet": "경기도의회 장윤정 의원, AI 기술 변화 및 교원 연수 방안 질의 김포시민신문",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xNk5BWFNESnNaN000T1JVYlVKLWhPajZYbS1SM2ptS3BINWt2WlFYdjBwR2hjWW9feGUwSGs4VEtDbkhUeVk2N2dLd3dZaW8?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "성남포커스",
+      "date": "2026.12.01",
+      "title": "경기도의회 장윤정 의원, AI 기술 변화를 교원 연수에 제때 반영해야",
+      "snippet": "경기도의회 장윤정 의원, AI 기술 변화를 교원 연수에 제때 반영해야 성남포커스",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xdGQ0Q3FoQkpDS0ltWWItYm8wdVY4dXlRSnctcGVLYmZFQmNfc2ZPc3lmalpvbFIza1FCYTVNTVhzX0U2N2duYmN3dU5CYU0?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "웹이코노미",
+      "date": "2026.12.01",
+      "title": "경기도의회 장윤정 의원, AI 기술 변화 신속 반영 촉구",
+      "snippet": "경기도의회 장윤정 의원, AI 기술 변화 신속 반영 촉구 웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UbjlSQnNwRDhScklkLVVnVFZEc09Xczl3bWhKQ3lJODNZMUlqUUt5RHNtcUsxaUNIV21mM3hwamNlRWIwVEczWTJueE1kOGNuaVY0ZXBWajV6OWpfUW16cEpfWW1Wdjg2WkZ3ZjZzWWpLUQ?oc=5"
+    },
+    {
+      "source": "google",
       "press": "k1ilbo.com",
       "date": "2026.12.01",
       "title": "경기도의회 장윤정 의원, 지역경제 현안 챙겨, 일일명예지점장 맡아 보증 상담, “기업인 목소리를 제도 개선으로 잇겠다”",
@@ -59,211 +203,347 @@
     },
     {
       "source": "naver",
-      "press": "paxetv.com",
+      "press": "newstown.co.kr",
       "date": "2026.12.01",
-      "title": "김성제 의왕시장 \"시민이 일상에서 체감하는 변화 만들 것\"...2027 시정 운...",
-      "snippet": "시는 의왕·군포·안산 3기 신도시와 오전·왕곡지구 등 주요 도시개발사업을 추진하고, 첨단산업단지와... 또한 AI·디지털 기반의 의왕미래교육센터 조성과 국공립어린이집 및 다함께돌봄센터 확충을 통해 교육·보육...",
-      "url": "http://www.paxetv.com/news/articleView.html?idxno=288358"
+      "title": "[김병철 시선·기자수첩①] 6139억 원 예산안, 도서관·공연장 개관 준비...",
+      "snippet": "김 시장은 내년도 예산 편성 방향과 도시개발, 광역교통, 교육·돌봄, 문화·복지시설의 주요 추진 계획을... 의왕·군포·안산 3기 신도시에서는 의왕역을 중심으로 교통체계를 갖추고 생활 기반시설을 확보하는 데 힘을...",
+      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=724132"
     },
     {
       "source": "naver",
-      "press": "viva100.com",
+      "press": "newstown.co.kr",
       "date": "2026.12.01",
-      "title": "한양대 ERICA 영재교육원, 2027학년도 신입생 120명 선발",
-      "snippet": "영재교육원은 안산시와 안산인재육성재단, 한양대학교 ERICA가 지역의 우수 인재를 조기에 발굴하고 체계적으로 육성하기 위해 2025년 업무협약을 체결하면서 추진됐다. 같은 해 하반기부터 영재교육 프로그램을...",
-      "url": "https://www.viva100.com/article/20261201500651"
+      "title": "안산 한양대 에리카 영재교육원, 첫 정식 과정에 120명 선발",
+      "snippet": "안산시는 1일 영재교육원이 기초과학과 로봇·인공지능(AI) 분야에서 각각 60명을 선발했다고 밝혔다. 분야별 최고 경쟁률은 3.3대 1이었다. 영재교육원은 필기시험과 심층 면접을 통해 학업 역량과 창의적 문제 해결...",
+      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=724122"
     },
     {
       "source": "naver",
-      "press": "viva100.com",
+      "press": "hansbiz.co.kr",
       "date": "2026.12.01",
-      "title": "안산성포고, 학교 텃밭서 기른 배추로 김장…취약계층에 전달",
-      "snippet": "김학범 교장은 “학생과 교사, 학부모가 함께 땀 흘린 결실이 지역의 이웃에게 닿게 되어 뜻깊다”며 “앞으로도 경기 RAS 교육을 바탕으로 학교와 지역이 함께 성장하는 교육을 이어 가겠다”고 말했다. 안산=",
-      "url": "https://www.viva100.com/article/20261201500638"
+      "title": "이철형 경기도의원, 안산 생활체육시설 확충·섬 지역 정주환경 개선 촉...",
+      "snippet": "(더불어민주당·안산8)이 안산 지역의 생활체육시설 확충과 섬 지역 정주환경 개선, 유기동물 보호관리 및... 상담과 교육 기능이 유지돼야 한다고 강조했다. 이에 박래혁 경기도 문화체육관광국장은 재정 여건에 따른...",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889281"
     },
     {
       "source": "naver",
-      "press": "viva100.com",
+      "press": "newsclaim.co.kr",
       "date": "2026.12.01",
-      "title": "안산문예당, 리처드 용재 오닐, 13년 만에 “안녕?! 오케스트라”와 재...",
-      "snippet": "오케스트라’는 음악을 매개로 아동·청소년의 성장과 변화를 지원하는 안산문화재단의 대표 예술교육 프로그램이다. 단원들은 파트별 연습과 합주, 다양한 문화예술 활동을 통해 음악적 기량을 쌓는 동시에 협력과 배려...",
-      "url": "https://www.viva100.com/article/20261201500611"
+      "title": "의왕시 내년도 예산 6139억원 편성 도시개발·교통망 확충 집중",
+      "snippet": "시민 생활과 직결되는 교육·복지·안전 분야에도 예산을 배분해 도시 성장과 생활 여건 개선을 함께... 도시개발 분야에서는 월암지구와 청계2지구, 의왕·군포·안산 3기 신도시, 오전·왕곡지구 사업을 추진합니다....",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085048"
     },
     {
       "source": "naver",
-      "press": "kmaeil.com",
+      "press": "businesspost.co.kr",
       "date": "2026.12.01",
-      "title": "안산시, 겨울철 수두 환자 증가에 따른 감염 예방수칙 준수 당부",
-      "snippet": "안산시가 겨울철 수두 환자가 증가함에 따라 영유아와 학령기 아동을 중심으로 예방접종과 개인위생 수칙... 확인하고, 교육시설에서는 감염 의심 사례를 조기에 파악하는 등 서로 긴밀하게 협력하는 환경이 필요하다....",
-      "url": "https://www.kmaeil.com/news/articleView.html?idxno=660405"
-    },
-    {
-      "source": "naver",
-      "press": "joongang.co.kr",
-      "date": "2026.12.01",
-      "title": "안산대 윤동열 총장 연임…‘AU VISION 2031’ 추진",
-      "snippet": "윤 총장은 첫 임기 동안 교육혁신과 재정 기반 확충, 교육의 질 관리 등을 추진했다. 안산대는 최근 4년간 정부재정지원사업에서 360억원 규모의 사업비를 수주했다. 9년 연속 선정된 대학혁신지원사업은 2025년 3주기...",
-      "url": "https://www.joongang.co.kr/article/25483477"
-    },
-    {
-      "source": "naver",
-      "press": "enetnews.co.kr",
-      "date": "2026.12.01",
-      "title": "퍼스트바리스타제과제빵학원, 12월 이벤트 진행… 전 과목 최대 50% 할인",
-      "snippet": "퍼스트바리스타제과제빵학원은 바리스타와 제과제빵 분야를 전문적으로 교육하는 기관으로, 강남을 비롯한 대구(동성로), 홍대, 수원, 종로, 안산, 천안, 평택, 부산, 인천, 분당미금, 화성동탄, 대전, 춘천, 울산, 김포...",
-      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=56990"
-    },
-    {
-      "source": "naver",
-      "press": "viva100.com",
-      "date": "2026.12.01",
-      "title": "강원 우수 귀어귀촌인, 전국 선발 대상·최우수상 석권",
-      "snippet": "지원과 교육 체계의 성과를 입증했다. 강원특별자치도는 지난달 16일 서울역 회의실에서 열린 사례발표 및... 나머지 수상자는 최우수상 경남 통영 김00 씨, 우수상 전남 완도 임00 씨와 경기 안산 이00 씨로 집계됐으며...",
-      "url": "https://www.viva100.com/article/20261201500313"
-    },
-    {
-      "source": "naver",
-      "press": "hapt.co.kr",
-      "date": "2026.12.01",
-      "title": "경기도, 입대의 법령위반 예방 순회 교육 완료",
-      "snippet": "경기도는 3월 20일부터 11월 13일까지 도내 공동주택 입주자대표회의 구성원 631명을 대상으로 한 법령위반 예방 순회 교육을 완료했다고 밝혔다. 수원·용인·남양주·안산·시흥·의정부·이천 등 7개 시에서 8회 실시된...",
-      "url": "https://www.hapt.co.kr/news/articleView.html?idxno=170145"
+      "title": "[인사] 대법원, 진실화해위원회, 미래경제 외",
+      "snippet": "유승환 △법원공무원교육원 박종원 △수원지방법원·수원가정법원 안산지원 사무국장 김휘태 △대전가정법원 사무국장 남연화 △대전회생법원 사무국장 조현진 △대구지방법원 서부지원 사무국장 정진욱 △대구가정법원...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453435"
     },
     {
       "source": "naver",
       "press": "siminilbo.co.kr",
       "date": "2026.12.01",
-      "title": "안산시, 한양대 ERICA 영재교육원 신입생 120명 선발",
-      "snippet": "영재교육원은 안산시와 안산인재육성재단, 한양대학교 ERICA가 지역 우수 인재를 발굴·육성하기 위해 2025년 업무협약을 체결하면서 추진됐다. 같은 해 하반기부터 교육 프로그램을 운영했으며, 2027학년도부터...",
-      "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160262624016453"
+      "title": "김성제 의왕시장, 2027년 시정 방향 제시…6,139억 원 예산 편성",
+      "snippet": "전년보다 4.8% 증액…교통·교육·복지·산업 기반 확충에 집중 ▲ 김성제 의왕시장이 제324회 의왕시의회... 도시개발 분야에서는 월암·청계2지구와 오전·왕곡지구, 의왕·군포·안산 3기 신도시 조성을 추진한다. 오전...",
+      "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160288411226593"
     },
     {
       "source": "naver",
-      "press": "munhwa.com",
+      "press": "getnews.co.kr",
       "date": "2026.12.01",
-      "title": "초록우산-안산시, 이주배경아동 지원 위한 민관 협력 강화",
-      "snippet": "고양=김준구 기자 아동복지전문기관 초록우산은 안산시와 함께 지역 내 이주배경아동을 지원하기 위한... 주요 협력 사업으로는 △이주배경아동의 안정적 정착을 돕기 위한 한글교육사업인 ‘널응원한글’ △건강보험...",
-      "url": "https://www.munhwa.com/article/11635268?ref=naver"
+      "title": "의왕시, 내년 예산 6139억 원 편성...전년 대비 4.8% 증가",
+      "snippet": "내년에는 월암지구, 청계2지구, 의왕.군포.안산 3기 신도시 및 오전.왕곡지구 등 도시개발사업을 신속히... 또 내손동 의왕미래교육센터를 AI.디지털 기반의 미래교육 거점으로 조성하고 의왕시만의 교육 브랜드 구축...",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889059"
     },
     {
       "source": "naver",
-      "press": "shinailbo.co.kr",
+      "press": "thepublic.kr",
       "date": "2026.12.01",
-      "title": "안산인재육성재단, 초등학생 대상 영어 시티투어 운영",
-      "snippet": "위한 업무협약을 체결한 이후 협력을 이어오고 있다. 재단은 \"앞으로도 지역 기관·기업과 손잡고 청소년들이 교육 기회에서 소외되지 않도록 다양한 체험형 교육 프로그램을 확대해 나가겠다\"고 말했다. [신아일보] 안산",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089676"
+      "title": "김성제 의왕시장, 2027년 시정 방향 제시… \"도시 성장 넘어 시민 일상 ...",
+      "snippet": "의왕미래교육센터 첫 삽, 의왕 종합병원 개설을 위한 사전심의 통과가 소개됐다. 개발사업·산업단지·광역교통으로 자족도시 기틀 다진다 내년에는 월암지구, 청계2지구, 의왕·군포·안산 3기 신도시, 오전·왕곡지구 등...",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=329274"
     },
     {
       "source": "naver",
-      "press": "ikld.kr",
+      "press": "globalepic.co.kr",
       "date": "2026.12.01",
-      "title": "GH 경기도 주거복지센터, 공모 선정 10개 시·군 사업성과 공유",
-      "snippet": "안산시는 방충망 교체와 LED 센서등 설치 등을 통한 주거환경 개선 사업을, 부천시는 청년의 주거 자립을 돕는 실습형 주거교육 사례를 소개했다. 시흥시는 노인 가구가 살던 곳에서 안전하게 생활할 수 있도록 주거...",
-      "url": "http://www.ikld.kr/news/articleView.html?idxno=345187"
+      "title": "김성제 의왕시장, 시정연설 통해 2027년 시정 방향 제시",
+      "snippet": "의왕미래교육센터 착공, 의왕 종합병원 의료기관 개설 사전심의 승인 등을 주요 성과로 꼽았다. 내년에는 월암지구와 청계2지구, 의왕·군포·안산 3기 신도시, 오전·왕곡지구 등 주요 도시개발사업에 속도를 낸다....",
+      "url": "https://www.globalepic.co.kr/view.php?ud=2026120114143685125f69d33b22_29"
     },
     {
       "source": "naver",
-      "press": "m-i.kr",
+      "press": "nspna.com",
       "date": "2026.12.01",
-      "title": "안산시, 제4기 통합지원협의체 출범…내년도 통합돌봄 계획 심의·의결",
-      "snippet": "강화 교육을 추진할 계획이다. 지역 주민의 참여를 통해 돌봄이 필요한 대상자를 조기에 발굴하고 지역사회 내 돌봄에 대한 인식을 높이는 데에도 힘쓸 방침이다. 이민근 안산시장은 \"안산시는 그동안 통합돌봄 사업을...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025372"
+      "title": "의왕시, 2027년 예산 6139억원 편성…자족도시·일상 체감 변화 방점",
+      "snippet": "개교 ▲의왕미래교육센터 착공 ▲의왕 종합병원 의료기관 개설 사전심의 승인 등을 제시했다. 도시 공간... 의왕·군포·안산 3기 신도시 및 오전·왕곡지구 등 주요 도시개발사업을 추진하고 오전 역세권 복합개발과...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=838657"
     },
     {
       "source": "naver",
-      "press": "m-i.kr",
+      "press": "hani.co.kr",
       "date": "2026.12.01",
-      "title": "안산시, 초록우산서 이주배경아동 후원금 1억4313만8000원 기탁받아",
-      "snippet": "매일일보 = 송훈희 기자 | 안산시는 지난달 30일 아동복지 전문기관 초록우산과 관내 이주배경아동 지원을... 후원금은 아동별 생활 여건과 필요에 따라 기초학습 및 한국어 교육, 적기 치료를 위한 의료 지원, 안정적인...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025370"
-    },
-    {
-      "source": "naver",
-      "press": "m-i.kr",
-      "date": "2026.12.01",
-      "title": "안산시, 한양대학교 에리카 영재교육원 2027학년도 합격자 120명 선발",
-      "snippet": "매일일보 = 송훈희 기자 | 안산시는 한양대학교 에리카(ERICA) 영재교육원이 2027학년도 신입생 최종 합격자 120명을 확정했다고 1일 밝혔다. 영재교육원은 지역 우수 인재를 일찍 발굴해 체계적으로 육성하고자 안산시와...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025362"
-    },
-    {
-      "source": "naver",
-      "press": "ibabynews.com",
-      "date": "2026.12.01",
-      "title": "교육부, 전국육아종합지원센터 운영 우수기관 시상… 23개 센터 우수사...",
-      "snippet": "역시 최우수상을 받은 경기 안산시센터는 부모교육 장소를 일터로 확대하고, 교육 일정을 저녁과 주말로 넓혔다. 교육 대상에 청년과 예비부모를 포함하고, 참여 방식도 개인 참여에서 가족 참여로 바꿨다. 그 결과 참여...",
-      "url": "https://www.ibabynews.com/news/articleView.html?idxno=157447"
-    },
-    {
-      "source": "naver",
-      "press": "whosaeng.com",
-      "date": "2026.12.01",
-      "title": "상급종합병원 판 바뀐다…지역 국립대병원 중심으로 재편되나",
-      "snippet": "(광주·군포·성남·수원·시흥·안산·안성·안양·여주·오산·용인·의왕·이천·평택·화성), 강원권... 보건복지부와 교육부는 지난 6월 국립대학병원 종합 육성방향을 발표하고 국립대병원을 지역 완결적 의료체계의...",
-      "url": "http://www.whosaeng.com/sub_read.html?uid=175768&section=sc1"
+      "title": "12월2일 인사",
+      "snippet": "유승환 △법원공무원교육원 박종원 ◇사무국장 △수원지방법원·수원가정법원 안산지원 김휘태 △대전회생법원 조현진 △〃가정법원 남연화 △대구〃 강구율 △울산〃 김성진 △〃지방법원 박찬석 △대구〃 서부지원...",
+      "url": "https://www.hani.co.kr/arti/society/internalmove/1290052.html"
     },
     {
       "source": "naver",
       "press": "dnews.co.kr",
       "date": "2026.12.01",
-      "title": "연말 公共공사 밀어내기…1.5조 기술형입찰 포함",
-      "snippet": "경기도교육청의 학교 턴키도 대기 중이다. ‘(가칭)왕숙2지구 에듀클러스터 조성공사’의 추정금액은... 종합심사낙찰제ㆍ종합평가낙찰제는 △(가칭)경기안산1교 신축 및 부대시설공사(387억원) △도봉산~옥정...",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301401339910226"
+      "title": "초록우산-안산시 이주배경아동 복지 사각지대 해소 위한 민관 협력 강화",
+      "snippet": "이주배경아동지원사업 후원금 전달식’ 개최… 총 1억 4300여만 원 규모 지원...전년 대비 사업 및 지원 규모 확대 아동복지전문기관 초록우산(회장 황영기)은 안산시(시장 이민근)와 함께 한글교육·의료·학습 지원 등...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011154357230426"
     },
     {
       "source": "naver",
-      "press": "newsis.com",
+      "press": "safetynews.co.kr",
       "date": "2026.12.01",
-      "title": "[오늘의 주요일정]사회(12월1일 화요일)",
-      "snippet": "앞, 교육공무직 처우개선 촉구 ▲오전 8시 자유대한호국단, 내자동 서울청 민원실 앞 인도 및 1개 차로, 한00 의원 수사 결과 발표 촉구 ▲오전 9시 안산KDT 지식산업센터 관리단, 효자동 사랑채 동측 건너편, 하나금융...",
-      "url": "https://www.newsis.com/view/NISX20261130_0003889609"
+      "title": "경기도교육청, 441개 학교서 예술교육 운영…성과 공유·내년 정책 논의",
+      "snippet": "경기도교육청은 1일 안산 엠블던호텔에서 '2026 라스(RAS) 경기 학교예술교육 성과공유회'를 개최했다고 밝혔다. 행사에는 교육정책 담당자와 학교예술교육 운영학교 교원, 융합예술교육 모델 개발 연구진, 정책실행연구회...",
+      "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251903"
     },
     {
       "source": "naver",
-      "press": "seoul.co.kr",
+      "press": "ngonews.kr",
       "date": "2026.12.01",
-      "title": "수술실·내시경센터·검사실 확충… 2032년 신관 ‘마스터플랜’ 시동",
-      "snippet": "고려대 안산병원은 진료 공간과 첨단 시설을 단계적으로 확충해 중증질환 치료 역량뿐 아니라 교육과 연구 기능까지 강화하고, 지역 거점 의료기관으로서 미래 성장 기반을 마련해 나갈 방침이다.",
-      "url": "https://www.seoul.co.kr/news/society/health-medical/2026/12/01/20261201015002?wlog_tag3=naver"
+      "title": "이주배경아동 1억4천만원 지원…안산시·초록우산, '복지 공백 메운다'",
+      "snippet": "이주배경아동이 겪는 교육과 의료, 생활 지원의 공백을 줄이기 위해 안산시와 초록우산이 협력 사업을 확대한다. 초록우산과 안산시는 올해 이주배경아동 지원사업에 총 1억4,313만8,000원을 투입한다고 1일 밝혔다....",
+      "url": "https://www.ngonews.kr/news/articleView.html?idxno=244733"
     },
     {
       "source": "naver",
-      "press": "newsis.com",
+      "press": "hansbiz.co.kr",
       "date": "2026.12.01",
-      "title": "[오늘의 주요일정]경기남부(12월1일 화요일)",
-      "snippet": "대상자 교육 수료 보고, 부시장실 ▲오후 3시, 안산브랜드 빵 개발 1주년 기념 및 위생분야 유공자 표창장 전달식, 제1회의실 ◇평택시 ▲오전 9시, 12월 직원 월례조회, 대회의실 ▲오전 11시, 제30회 남부노인대학...",
-      "url": "https://www.newsis.com/view/NISX20261130_0003889645"
+      "title": "김성제 의왕시장, 도시개발·광역교통망·교육복지 인프라 확충 집중",
+      "snippet": "8% 늘어난 6139억 원으로 편성하고 도시개발과 광역교통망 확충, 교육·복지 기반시설 조성에 집중한다. 주요... 월암지구와 청계2지구, 의왕·군포·안산 3기 신도시, 오전·왕곡지구 등 대규모 도시개발사업을 중심으로 도시...",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889248"
     },
     {
       "source": "naver",
-      "press": "cstimes.com",
+      "press": "kyeonggi.com",
       "date": "2026.12.01",
-      "title": "GH 경기도 주거복지센터, '주거복지사업 아이디어 공모 성과공유회' 개...",
-      "snippet": "세부 내용을 보면 안산시는 방충망 교체와 LED 센서등 설치 등을 통한 생활밀착형 주거환경 개선 사업을, 부천시는 청년층의 안정적인 주거 자립을 돕는 실습형 주거교육 프로그램을 소개했다. 이어 시흥시는 고령자...",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=730024"
+      "title": "[종달새FOCUS] 김태희 경기도의원 “4년 뒤 지역 위해 열심히 뛴 의원으...",
+      "snippet": "안산의 주거환경 개선과 교통, 교육, 생활기반시설 확충은 물론 다양한 국적과 문화를 가진 주민들이 함께 살아가는 지역의 특성을 고려해 다문화가정과 이주배경 학생들을 위한 교육 및 생활 지원에도 관심을 기울이고...",
+      "url": "https://www.kyeonggi.com/article/20261201580456"
     },
     {
       "source": "naver",
-      "press": "segye.com",
+      "press": "gasnews.com",
       "date": "2026.12.01",
-      "title": "GH, 경기도 31개 시·군 주거복지센터 구축 완료",
-      "snippet": "이날 행사에서는 지난 5월 선정돼 총 1억7000만원의 사업비를 지원받은 10개 공모사업 가운데 안산(방충망·LED 센서등 교체), 부천(청년 주거 자립 실습교육), 시흥(노인 가구 맞춤형 집수리)의 우수사례가 공유됐다....",
-      "url": "https://www.segye.com/newsView/20261201500648?OutUrl=naver"
+      "title": "12월 1일 입찰정보",
+      "snippet": "▣ 2027년 연성정수장 액화가스(산소, 이산화탄소) 연간 단가 구매 발주처 : 경기도 안산시 입 찰 : 12월... 경기도교육청 청심국제고등학교 입 찰 : 12월 10일 10:00 ▣ 2027년 실험용 고압가스 11종(12품목) 구매...",
+      "url": "https://www.gasnews.com/news/articleView.html?idxno=127976"
+    },
+    {
+      "source": "naver",
+      "press": "pointdaily.co.kr",
+      "date": "2026.12.01",
+      "title": "경기도교육청, 예술로 열어가는 미래교육... 학생 성장에 힘 싣는다",
+      "snippet": "경기도교육청은 1일 안산 엠블던호텔에서 올해 학교예술교육 정책 추진 성과를 공유하고 2027년 정책 방향을 모색하기 위한 '2026 라스(RAS) 경기 학교예술교육 성과공유회'를 개최했다. 이날 행사에는 교육정책 담당자와...",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328262"
+    },
+    {
+      "source": "naver",
+      "press": "inews24.com",
+      "date": "2026.12.01",
+      "title": "GH 경기도 주거복지센터, 7개 시·군 기초센터와 업무협약…31개 시·군...",
+      "snippet": "발표에서는 △안산시의 방충망 교체 및 LED 센서등 설치 등 주거환경 개선 사업 △부천시의 청년 주거 자립 실습형 교육 △시흥시의 고령자 가구 주거 위험 진단 및 맞춤형 집수리 지원 모델이 소개됐다. GH와 경기도, 각...",
+      "url": "http://www.inews24.com/view/2032441"
+    },
+    {
+      "source": "naver",
+      "press": "edaily.co.kr",
+      "date": "2026.12.01",
+      "title": "오늘의 인사 종합",
+      "snippet": "유승환 △법원공무원교육원 박종원 △수원지방법원·수원가정법원 안산지원 사무국장 김휘태 △대전가정법원 사무국장 남연화 △대전회생법원 사무국장 조현진 △대구지방법원 서부지원 사무국장 정진욱...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04264006645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
+    {
+      "source": "naver",
+      "press": "joongangenews.com",
+      "date": "2026.12.01",
+      "title": "김성제 의왕시장, \"일상의 변화 체험할 것\"…2027년 시정 방향 제시",
+      "snippet": "개교 ▲의왕미래교육센터 착공 ▲의왕 종합병원 의료기관 개설 사전심의 승인 등을 제시했다. 2027년 분야별 핵심 사업과 추진 방향을 설명했다. 먼저, 월암지구와 청계2지구, 의왕·군포·안산 3기 신도시 및 오전...",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=567975"
+    },
+    {
+      "source": "naver",
+      "press": "hankookilbo.com",
+      "date": "2026.12.01",
+      "title": "[인사] 산업통상부 외",
+      "snippet": "유승환 △법원공무원교육원 박종원 △수원지방법원·수원가정법원 안산지원 사무국장 김휘태 △대전가정법원 사무국장 남연화 △대전회생법원 사무국장 조현진 △대구지방법원 서부지원 사무국장 정진욱...",
+      "url": "https://www.hankookilbo.com/news/article/A2026120115560002916?did=NA"
+    },
+    {
+      "source": "naver",
+      "press": "lawissue.co.kr",
+      "date": "2026.12.01",
+      "title": "경기도교육청, 441개교 예술교육 운영 성과 공유… 융합예술 수업모델·...",
+      "snippet": "안산 엠블던호텔에서 열린 성과공유회에는 학교예술교육 운영학교 교원과 정책 담당자, 융합예술교육 모델 개발 연구팀, 정책실행연구회 교원 등 200여 명이 참석했다. 경기도교육청은 이날 공유된 학교별 운영 경험과...",
+      "url": "https://www.lawissue.co.kr/view.php?ud=202612011604486983d94aa4ada6_12"
+    },
+    {
+      "source": "naver",
+      "press": "yna.co.kr",
+      "date": "2026.12.01",
+      "title": "한양대 에리카 영재교육원 교육생 선발…평균 경쟁률 2대 1",
+      "snippet": "경기 안산시는 내년 3월 개원하는 한양대학교 에리카 영재교육원의 교육생 모집 결과 평균 2대 1의 경쟁률을 보였다고 1일 밝혔다. 영재교육원은 초등학교 5학년부터 중학교 2학년까지 학년별 기초과학 분야와 로봇...",
+      "url": "https://www.yna.co.kr/view/AKR20261201167600061?input=1195m"
+    },
+    {
+      "source": "naver",
+      "press": "newsclaim.co.kr",
+      "date": "2026.12.01",
+      "title": "[SK증권 인사추적] 전우종·정준호 후임 후보에 56세 동갑 박삼규·최창...",
+      "snippet": "연세대학교 체육교육학과를 졸업하고 같은 대학에서 사회체육학 석사학위를 받은 김 본부장은 KB증권과... SK증권 안산지점과 서초지점, 강남PIB센터, 금융소비자보호실을 거쳤으며 지난해 12월 이사대우로...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084954"
+    },
+    {
+      "source": "naver",
+      "press": "kgnews.co.kr",
+      "date": "2026.12.01",
+      "title": "의왕시 2027년 본예산 6139억 원 편성..시의회 심의 요청",
+      "snippet": "의왕미래교육센터 착공, 의왕 종합병원 의료기관 개설 사전심의 승인 등을 꼽았다. 내년에는 주요 도시개발사업을 본격 추진해 도시 경쟁력을 높인다는 계획이다. 월암지구와 청계2지구, 의왕·군포·안산 3기 신도시...",
+      "url": "https://www.kgnews.co.kr/news/article.html?no=921925"
+    },
+    {
+      "source": "naver",
+      "press": "shinailbo.co.kr",
+      "date": "2026.12.01",
+      "title": "경기도교육청, 학교예술교육 성과공유회 개최…441개교 운영",
+      "snippet": "1일 경기도교육청에 따르면 이날 안산 엠블던호텔에서 열린 '2026 라스(RAS) 경기 학교예술교육 성과공유회'에는 정책 담당자와 교원, 융합예술교육 연구팀 등 200여명이 참석했다. 올해 도내 학교예술교육 정책 운영학교는...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090149"
+    },
+    {
+      "source": "naver",
+      "press": "nspna.com",
+      "date": "2026.12.01",
+      "title": "[안산시 정책 브리핑] 안산시, 한양대 에리카 영재원 신입생 120명 선발...",
+      "snippet": "중2까지 대상 확대…지역 인재 육성 이민근 안산시장은 정식 교육기관 승인과 교육 대상 중학교 2학년 확대를 계기로 지역 학생들이 과학기술의 꿈을 펼치도록 체계적인 교육 기반을 넓혀가겠다고 강조했다. 이번...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=838635"
+    },
+    {
+      "source": "naver",
+      "press": "getnews.co.kr",
+      "date": "2026.12.01",
+      "title": "김성제 의왕시장, 시정연설서 올해 시정 방향 제시",
+      "snippet": "의왕미래교육센터 착공, 의왕 종합병원 의료기관 개설 사전심의 승인 등을 제시했다. 이어, 올해 분야별 주요 사업과 추진 방향을 설명했다. 우선 월암지구와 청계2지구, 의왕·군포·안산 3기 신도시 및 오전·왕곡지구 등...",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889105"
+    },
+    {
+      "source": "naver",
+      "press": "kyeonggi.com",
+      "date": "2026.12.01",
+      "title": "안산교육지원청 ‘성장 네트워크 나눔’… 초등교원 150여명 한자리에",
+      "snippet": "안산교육지원청은 1일 호텔스퀘어 안산에서 관내 초등학교 교무부장과 연구부장, 신규·저경력 교사 등 150여명이 참석한 가운데 ‘2026 안산 초등 교원 성장 네트워크 나눔’을 열었다. 참석 교원들은 인공지능(AI) 시대의...",
+      "url": "https://www.kyeonggi.com/article/20261201580366"
+    },
+    {
+      "source": "naver",
+      "press": "shinailbo.co.kr",
+      "date": "2026.12.01",
+      "title": "안산대, '2026 지산학 동반성장 EXPO' 개최…교육성과 공유",
+      "snippet": "경기 안산대학교가 학생들의 교육성과를 지역사회 및 산업체와 공유하고 지역 인재 양성을 위한 협력 기반을 강화하는 자리를 마련했다. 1일 안산대에 따르면 지난달 25일부터 27일까지 교내 강석봉기념관 등에서 '2026...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090108"
+    },
+    {
+      "source": "naver",
+      "press": "shinailbo.co.kr",
+      "date": "2026.12.01",
+      "title": "의왕시, 내년 예산 6139억원 편성…도시 자족기능·생활 인프라 확충",
+      "snippet": "경기 의왕시가 내년도 예산을 올해보다 4.8% 늘리고 도시개발과 기업 성장 기반 마련, 교통·교육·복지... 시는 월암·청계2지구와 의왕·군포·안산 3기 신도시, 오전·왕곡지구 등 주요 도시개발사업을 본격 추진한다....",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090099"
+    },
+    {
+      "source": "naver",
+      "press": "kgnews.co.kr",
+      "date": "2026.12.01",
+      "title": "한양대 에리카 영재교육원, 2027학년도 신입생 120명 최종 확정",
+      "snippet": "최대 경쟁률 3.3대 1 기록… 내년 2월 입학식 후 3월부터 교육 시작 교육 대상 중2까지 확대, 지역 과학기술 미래 인재 육성 박차 안산시가 한양대학교 에리카(ERICA) 영재교육원의 2027학년도 신입생 120명을 최종...",
+      "url": "https://www.kgnews.co.kr/news/article.html?no=921882"
+    },
+    {
+      "source": "naver",
+      "press": "newspim.com",
+      "date": "2026.12.01",
+      "title": "한양대 ERICA 영재교육원, 정식 인가 첫 신입생 120명 확정",
+      "snippet": "이민근 안산시장은 \"한양대 ERICA 영재교육원이 정식 교육기관으로 운영되고 교육 대상도 중학교 2학년까지 확대되는 만큼 지역 학생들이 과학기술 분야의 꿈을 키우고 역량을 마음껏 발휘하길 기대한다\"며 \"지역...",
+      "url": "https://www.newspim.com/news/view/20261201001096"
+    },
+    {
+      "source": "naver",
+      "press": "incheonilbo.com",
+      "date": "2026.12.01",
+      "title": "경기 학교예술교육 441개교 운영…현장 사례 공유",
+      "snippet": "1일 인천일보 취재를 종합하면 도교육청은 이날 안산 엠블던호텔에서 '2026 라스(RAS) 경기 학교예술교육 성과공유회'를 열었다. 행사에는 정책 담당자와 학교예술교육 운영학교 교원, 융합예술교육 모델 개발 연구팀 등...",
+      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338279"
+    },
+    {
+      "source": "naver",
+      "press": "weeklytoday.com",
+      "date": "2026.12.01",
+      "title": "[위클리오늘] 경기교육청, 학생 AI 활용 기준 의견 수렴",
+      "snippet": "학교예술교육 성과공유회'를 개최했다. 12월 1일 안산 엠블던호텔에서 진행된 이번 행사에는 정책 담당자, 학교예술교육 운영학교 담당 교원, 융합예술교육 모델 개발 연구팀, 정책실행연구회 교원 등 200여 명이...",
+      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=804195"
     },
     {
       "source": "google",
-      "press": "전국매일신문",
+      "press": "뉴스파노라마",
       "date": "2026.12.01",
-      "title": "안산시, 한양대 ERICA 영재교육원 신입생 120명 확정",
-      "snippet": "안산시, 한양대 ERICA 영재교육원 신입생 120명 확정 전국매일신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRLWVmNExuQ29Gd2lXSlpQMVIxTVE0bDNqSkVEVkFwaWFYWnZiTTNVLWQ5TXBRMV95NlFzSzd5ak5ac29BTFFvY0dXcENKM3NteXZ6QWFqYmYwZzBHSXJfQVRRSEthbWNvQUNZa053?oc=5"
+      "title": "안산교육지원청, 유·어·초를 잇는 RAS교육 나눔으로 유아의 안정적인 학교 적응 지원",
+      "snippet": "안산교육지원청, 유·어·초를 잇는 RAS교육 나눔으로 유아의 안정적인 학교 적응 지원 뉴스파노라마",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WWV9JcnlJSzBRYmdTdzdrR1NXYVFPMTZkN3Fac3p5RGJnNENXTUp6cERsRWZSRHNNbVIzUm1WZlljTjdJSGxJeHp0dmlJZGNISEg0RnpkNmtTNzlxMnFKNGJPUUVySWVReGZfeEpoTQ?oc=5"
     },
     {
       "source": "google",
-      "press": "경기시사투데이",
+      "press": "매일일보",
       "date": "2026.12.01",
-      "title": "평택시, LG유플러스와 함께 시민 디지털 역량 강화 교육",
-      "snippet": "평택시, LG유플러스와 함께 시민 디지털 역량 강화 교육 경기시사투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWMGNmYnBveGNfYnVlZGZzcWNzRWk0SDV1LW9xbnd2eUhmS1J1QUF3Y1ZxTzFDVVJleXR2cVhRX0RuanhOQkFCaXE0anBQNnhNZDktT2pJcEQ1MWJzNjJ4U0FVeW4tdVV1TGc?oc=5"
+      "title": "안산교육지원청, 교사 행정업무 줄이는 'AI 옆반쌤 시리즈' 6종 보급",
+      "snippet": "안산교육지원청, 교사 행정업무 줄이는 'AI 옆반쌤 시리즈' 6종 보급 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vOUNoLWo5Rk11MnBTaU1DbjZPbzJlUmtHbEMzMU1NTG9CUlN4ZEtOTkhFYS1FdWNReUlfb0lLVU5jbl9QR3IxdVM2VGxic0xFSEtZN1ZBVWxlYWxKM2dCVEpyOGk?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "경기in",
+      "date": "2026.12.01",
+      "title": "“막힐 땐 옆 반 선생님께 묻듯이” 안산교육지원청, `AI 옆반쌤 시리즈` 보급",
+      "snippet": "“막힐 땐 옆 반 선생님께 묻듯이” 안산교육지원청, `AI 옆반쌤 시리즈` 보급 경기in",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9YaU9sY0lWcWxBbHBDZEc0SUlfTlFvN0RHMW5EZXdtWE03OGUwVDlLMjI3S0Z1NHNNR2ZjLVgwTHhPUHc?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "누리일보",
+      "date": "2026.12.01",
+      "title": "안심온심, 학교의 실천에서 내일의 길을 찾다! 안산교육지원청, 인성교육·세계시민교육 나눔 한마당 개최",
+      "snippet": "안심온심, 학교의 실천에서 내일의 길을 찾다! 안산교육지원청, 인성교육·세계시민교육 나눔 한마당 개최 누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWUFITnNqQzdxZXdZTFZxMHc5NmdtSndMZXFjaU5GLTQzYzhUSjJQdjlBQVZsR1cwTGNZdHFUTl9kWm9lZzV3LUhKV0NyY2JoRGQteEdJclo3aVE?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "경기매일",
+      "date": "2026.12.01",
+      "title": "안산대학교, 「2026 지산학 동반성장 EXPO」 개최… 지역·산업체와 교육성과 공유",
+      "snippet": "안산대학교, 「2026 지산학 동반성장 EXPO」 개최… 지역·산업체와 교육성과 공유 경기매일",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JY3FZcG9Ic2NWMEpXM0FOV0ZXaDJwaHdEdlFqUDByUmcwVFVaT2FuMDFvcWNXa0FyVzNlRXY2LUNVSE1ZTmNOVDRLSWRpVVZTZWR2aG04cGdjUEs1V3NpRERfSnVNdVk?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "경인방송 뉴스",
+      "date": "2026.12.01",
+      "title": "[찾았다 경기교육⑧] 이주 학생들의 다양한 문화와 언어를 존중하는 안산 '관산중학교'",
+      "snippet": "[찾았다 경기교육⑧] 이주 학생들의 다양한 문화와 언어를 존중하는 안산 '관산중학교' 경인방송 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xUXBkVlF0YmJyYm9fZ0JUZnBZMGFpV1VvaEdrNFd1WGltVVlQdWVOMkZmTTdJZUZQS3VRLWkyVkVvSGctdENlZWYyT3FTcmNha1hxQzduR3JSdlowYUF6UFZjYWc?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "베리타스알파",
+      "date": "2026.12.01",
+      "title": "안산대 '2026 지산학 동반성장 EXPO' 개최.. 지역/산업체와 교육성과 공유",
+      "snippet": "안산대 '2026 지산학 동반성장 EXPO' 개최.. 지역/산업체와 교육성과 공유 베리타스알파",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HV05KVnROWUpPZ1Vjazl2eFh0T2JYa3ZOUVVVRjNXekR6YXYwRFNWNFU2eVVIdVFTWjAxeGw0X1dDUUdLRGdDckthT2dLUll3RkZOamJyUlRSNE1pbFFfcUFDeHlZSTltMk9maQ?oc=5"
     },
     {
       "source": "naver",
@@ -291,27 +571,19 @@
     },
     {
       "source": "google",
-      "press": "전국매일신문",
-      "date": "2026.11.30",
-      "title": "장윤정 경기도의원, 마을공동체 활성화 지원 약속",
-      "snippet": "장윤정 경기도의원, 마을공동체 활성화 지원 약속 전국매일신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtNEFPUnN1aWtnUzMyYW5zQkNTQ1VSZFR4NERqU1cxSGc4Nk9QTU9JcGJqWkhUc3IxSXJqeWtxdVlfUHdpTGVNdk84d0dzeWVMQTJYUnBIQkx1OWJjX3JQWHd4Tjl2OUFUU1BMbGl3?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "경기종합뉴스",
-      "date": "2026.11.30",
-      "title": "장윤정 경기도의원, 필수 경비 빠진 ‘전략 없는 전략적 미편성’, 대안 없는 예산 운용 우려”",
-      "snippet": "장윤정 경기도의원, 필수 경비 빠진 ‘전략 없는 전략적 미편성’, 대안 없는 예산 운용 우려” 경기종합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MM0p0MDhqZDFUd2w0NmJWUTdwUXNUV2pHdnp4T0IxTXhQZTcwWmExcm54ZzRzVXFFa0RpRVJGMGZITWFmNzR4S2lGbHhtbmM2cmRoeENFeHhJcDk4VVppOFBBN1AtNzQ3dHJSYzM5SFYyd1B4?oc=5"
-    },
-    {
-      "source": "google",
       "press": "화성저널",
       "date": "2026.11.30",
       "title": "장윤정 경기도의원, ‘2026 경기마을 민관합동 연찬회’ 축사… “이웃이 이웃을 구하는 마을공동체, 예산·제도로 든든히 뒷받침할 것”",
       "snippet": "장윤정 경기도의원, ‘2026 경기마을 민관합동 연찬회’ 축사… “이웃이 이웃을 구하는 마을공동체, 예산·제도로 든든히 뒷받침할 것” 화성저널",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZNEpuZzI0YmFZeGo3Y0JjeHMxM3EyUnFXTDQ4RlVueEhHVjZEWkVITVFzN2stbFJlV3lvdUZQdDk5OFBUYmV1S0NoMHRLLUZpb00xX185ZTVRSEUzQnZQSjZtdEtZdw?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "피디언뉴스",
+      "date": "2026.11.30",
+      "title": "장윤정 경기도의원, '전략 없는 전략적 미편성' 질타…필수 경비 확보 대안 촉구",
+      "snippet": "장윤정 경기도의원, '전략 없는 전략적 미편성' 질타…필수 경비 확보 대안 촉구 피디언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWV0tERVlHQUtKVEdCUG5TdW84bXR6RGVxRGRVMXZEXzFyeFVJSzJINTR0SDZIZnJUa01MZzEyTkIzUlh0LTFVZjlYeTZHRnBCc3VMc1MteXRLb0JI?oc=5"
     },
     {
       "source": "google",
@@ -323,11 +595,35 @@
     },
     {
       "source": "google",
+      "press": "전국매일신문",
+      "date": "2026.11.30",
+      "title": "장윤정 경기도의원, 마을공동체 활성화 지원 약속",
+      "snippet": "장윤정 경기도의원, 마을공동체 활성화 지원 약속 전국매일신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtNEFPUnN1aWtnUzMyYW5zQkNTQ1VSZFR4NERqU1cxSGc4Nk9QTU9JcGJqWkhUc3IxSXJqeWtxdVlfUHdpTGVNdk84d0dzeWVMQTJYUnBIQkx1OWJjX3JQWHd4Tjl2OUFUU1BMbGl3?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "경기시사투데이",
+      "date": "2026.11.30",
+      "title": "장윤정 경기도의원, 필수 경비 빠진 ‘전략 없는 전략적 미편성’, 대안 없는 예산 운용 우려“",
+      "snippet": "장윤정 경기도의원, 필수 경비 빠진 ‘전략 없는 전략적 미편성’, 대안 없는 예산 운용 우려“ 경기시사투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTnMyNldaejUxWXFtTVBMWENxYkE0aXc5cjFUbGhxYzJlanhQSGdSVDNYdC1CZmZtODlVU2VNU3VpMktULS1SR19tN3p0bi1CRVdFUWtCSFMyLTExTXRwXzBsNVNncWhVVEE?oc=5"
+    },
+    {
+      "source": "google",
       "press": "일간경기",
       "date": "2026.11.30",
       "title": "장윤정 의원, “이웃 구하는 마을공동체, 예산·제도로 뒷받침할 것”",
       "snippet": "장윤정 의원, “이웃 구하는 마을공동체, 예산·제도로 뒷받침할 것” 일간경기",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyZTJVYVNEMXowVkU2cGlVY3RyTDhhSE1tQS1WeUY4WDBsNGU1X01SZXFDMDlIWHBiYkZQblBtWUJZeDJ0Zk5CamhyQzViQktYWWllQzdjM1FFQ0g4RWpESGFJTUJyY21W?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "https://www.newscenterkorea.com/",
+      "date": "2026.11.30",
+      "title": "[지방의회 돋보기] 장윤정 도의원, 교육청 '전략적 미편성'에 \"무책임한 행정\"",
+      "snippet": "[지방의회 돋보기] 장윤정 도의원, 교육청 '전략적 미편성'에 \"무책임한 행정\" https://www.newscenterkorea.com/",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFYURZMFIxejRrdXdfdjhUSjlkeklfc3QyNTBtb3YtWklpSGhEOWwzejlwekxkZjRNNFRISjVlRHpyR2ZTUDUtbktJMmRnb1VQcG9qMFhLVWRSVW1wUFF6YUhZbEVkZUEteS1CZWdkM1BHdw?oc=5"
     },
     {
       "source": "naver",
@@ -587,14 +883,6 @@
     },
     {
       "source": "naver",
-      "press": "newstomato.com",
-      "date": "2026.11.30",
-      "title": "호반건설, 안산 주공4단지 재건축 수주…올해 누적 1조5000억원",
-      "snippet": "사업지는 안산 상록구 성포동입니다. 지하 2층~지상 35층 8개동, 1117세대 규모 아파트와 부대복리시설이 들어섭니다. 연면적은 17만5799㎡, 총 공사비는 약 3712억원입니다. 안산에서는 두 번째 수주입니다. 호반건설은...",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1322319&inflow=N"
-    },
-    {
-      "source": "naver",
       "press": "biz.sbs.co.kr",
       "date": "2026.11.30",
       "title": "호반건설, 안산 주공4단지 재건축 수주…공사비 3천712억원",
@@ -603,43 +891,11 @@
     },
     {
       "source": "naver",
-      "press": "dizzotv.com",
+      "press": "newstomato.com",
       "date": "2026.11.30",
-      "title": "호반건설, 3712억원 규모 안산 주공4단지 재건축 시공사 선정",
-      "snippet": "이번 사업은 경기도 안산시 상록구 성포동 일원에 지하 2층~지상 35층, 8개동, 공동주택 1117세대와 부대복리시설을 조성하는 프로젝트다. 연면적은 17만5799㎡, 총 공사비는 약 3712억원이다. 사업지 인근에는 수도권 지하철...",
-      "url": "https://www.dizzotv.com/site/data/html_dir/2026/11/30/2026113080050.html"
-    },
-    {
-      "source": "naver",
-      "press": "edaily.co.kr",
-      "date": "2026.11.30",
-      "title": "안산 주공4단지 품은 호반건설…올해 누적 1.5조 달성",
-      "snippet": "이번 사업은 안산시 상록구 성포동 일대에 지하 2층~지상 35층, 8개동, 총 1117가구 규모 공동주택과 부대복리시설을 조성하는 프로젝트다. 면적은 17만5799㎡에 달하고 공사비는 약 3712억원 수준이다. 이 단지는 기존...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01912246645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-    },
-    {
-      "source": "naver",
-      "press": "arunews.com",
-      "date": "2026.11.30",
-      "title": "호반건설, '3,712억원' 안산 주공4단지 재건축 시공권 확보",
-      "snippet": "이 단지는 안산시 상록구 성포동 588번지 일대로 연면적이 17만5,799㎡다. 재건축을 통해 용적률 279.9%, 건폐율 17.4%를 적용해 지하2~지상35층 높이의 아파트 8개동 1,117세대와 부대복리시설 등을 건립한다. 총 공사비는 약...",
-      "url": "https://www.arunews.com/news/articleView.html?idxno=70160"
-    },
-    {
-      "source": "naver",
-      "press": "shinailbo.co.kr",
-      "date": "2026.11.30",
-      "title": "호반건설, 3712억원 규모 '안산 주공4단지 재건축' 시공권 확보",
-      "snippet": "안산 주공4단지 재건축은 경기 안산시 상록구 성포동 일원에 지하 2층~지상 25층 8개동, 1117가구 규모 공동주택과 부대복리시설을 짓는 3712억원 규모 공사다. 호반건설에 따르면 사업지는 지하철 4호선과 수인분당선이...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089172"
-    },
-    {
-      "source": "naver",
-      "press": "smarttoday.co.kr",
-      "date": "2026.11.30",
-      "title": "[재계브리핑] LH, 향후 5년간 50만 가구 착공·182조원 발주 外",
-      "snippet": "이번 사업은 경기도 안산시 상록구 성포동 588번지 일원에 지하 2층~지상 최고 35층, 8개 동, 공동주택 1117가구와 부대복리시설을 조성하는 프로젝트다. 연면적은 17만5799㎡로 총공사비는 약 3712억원이다. 사업지는...",
-      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114159"
+      "title": "호반건설, 안산 주공4단지 재건축 수주…올해 누적 1조5000억원",
+      "snippet": "사업지는 안산 상록구 성포동입니다. 지하 2층~지상 35층 8개동, 1117세대 규모 아파트와 부대복리시설이 들어섭니다. 연면적은 17만5799㎡, 총 공사비는 약 3712억원입니다. 안산에서는 두 번째 수주입니다. 호반건설은...",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1322319&inflow=N"
     },
     {
       "source": "google",
@@ -659,14 +915,6 @@
     },
     {
       "source": "google",
-      "press": "경기중앙신문",
-      "date": "2026.11.30",
-      "title": "경기도의회 장윤정 의원, ‘2026 경기마을 민관합동 연찬회’ 축사",
-      "snippet": "경기도의회 장윤정 의원, ‘2026 경기마을 민관합동 연찬회’ 축사 경기중앙신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mdHF4bGEtd0RlckczeFFfYmFGamRqSmZnbDdxXzUzbXNRTVJGc0RmZm9pelAxUEZOZWhpSmRDVFlRSHJKVS1NZjVDcVlwcUZseXpHSzJFdDhLYkZreWlMYlFtTmFfWGRD?oc=5"
-    },
-    {
-      "source": "google",
       "press": "경기포커스",
       "date": "2026.11.30",
       "title": "경기도의회 장윤정 의원, 필수 경비 빠진 전략 없는 전략적 미편성, 대안 없는 예산 운용 우려",
@@ -675,11 +923,11 @@
     },
     {
       "source": "google",
-      "press": "미디어타임즈",
+      "press": "경인종합일보",
       "date": "2026.11.30",
-      "title": "경기도의회 장윤정 의원, 2026 경기마을 민관합동 연찬회 축사, 이웃이 이웃을 구하는 마을공동체, 예산 제도로 든든히 뒷받침할 것",
-      "snippet": "경기도의회 장윤정 의원, 2026 경기마을 민관합동 연찬회 축사, 이웃이 이웃을 구하는 마을공동체, 예산 제도로 든든히 뒷받침할 것 미디어타임즈",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Fc0Q5ZkJfR0JDQXpNOFJoN2hFMTJxS3VtTWFpZXNzaWg5NjB5Umc5MHR2WUl0ZzZadU1IeTMxZFlEVGg1?oc=5"
+      "title": "경기도의회 장윤정 의원, “이웃이 이웃을 구하는 마을공동체, 예산·제도로 든든히 뒷받침할 것”",
+      "snippet": "경기도의회 장윤정 의원, “이웃이 이웃을 구하는 마을공동체, 예산·제도로 든든히 뒷받침할 것” 경인종합일보",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mSlVmTDE5VnBkelBkQXQyeU5aSXVNVi00Wm10eVljVWNBUmNEM1RDaHRTVWp4UHYzYkVlTE0yV0EyVlZZS0lWTVpVTDV5UlkxQVBySHVhZnVSSkdXYXNJOHcwU0tsdi1JUHZFMjFoV0s2Z9IBckFVX3lxTE9mSlVmTDE5VnBkelBkQXQyeU5aSXVNVi00Wm10eVljVWNBUmNEM1RDaHRTVWp4UHYzYkVlTE0yV0EyVlZZS0lWTVpVTDV5UlkxQVBySHVhZnVSSkdXYXNJOHcwU0tsdi1JUHZFMjFoV0s2Zw?oc=5"
     },
     {
       "source": "google",
@@ -688,190 +936,6 @@
       "title": "경기도의회 장윤정 의원, 2026 경기마을 민관합동 연찬회서 공동체 지원 약속",
       "snippet": "경기도의회 장윤정 의원, 2026 경기마을 민관합동 연찬회서 공동체 지원 약속 웹이코노미",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qUnRnQ08yLUxyOVplSHIzU25OOXJDOFpUTnN4MVVhcENKRFVRU2htWTk4SjZwR2d4QjJ2Z21PYjh3RlJnNFc2a0xnZ2g5QjZLUGJvQ0FKX19Hc1AyODdSQUZNdU91MDY5MVhBbWc2TnpNZw?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "피디언뉴스",
-      "date": "2026.11.30",
-      "title": "장윤정 경기도의원, '전략 없는 전략적 미편성' 질타…필수 경비 확보 대안 촉구",
-      "snippet": "장윤정 경기도의원, '전략 없는 전략적 미편성' 질타…필수 경비 확보 대안 촉구 피디언뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWV0tERVlHQUtKVEdCUG5TdW84bXR6RGVxRGRVMXZEXzFyeFVJSzJINTR0SDZIZnJUa01MZzEyTkIzUlh0LTFVZjlYeTZHRnBCc3VMc1MteXRLb0JI?oc=5"
-    },
-    {
-      "source": "naver",
-      "press": "weeklytoday.com",
-      "date": "2026.11.30",
-      "title": "[위클리오늘] 경북도육아종합지원센터, 전국 우수사례 공모전 '최우수상...",
-      "snippet": "이날 대상은 AI 기반 대체교사 자동 연결 시스템을 운영한 경기 안성시센터가 받았으며, 경북도센터와 함께 부모교육 참여 인원을 전년 대비 51.7% 늘린 경기 안산시센터가 최우수상에 선정됐다. 강민규 교육부...",
-      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=804044"
-    },
-    {
-      "source": "naver",
-      "press": "gukjenews.com",
-      "date": "2026.11.30",
-      "title": "안산시, 성평등 조직문화 사업 우수기관…장관 표창",
-      "snippet": "문화예술 교육을 통한 직원 소통과 재충전 지원이 꼽혔다. 여성보육과는 각 부서가 개선 과제를 이행하도록 독려하고 모든 부서의 참여를 이끌었으며, 시의 조직문화 개선 과제 이행률은 100%를 기록했다. 이민근 안산시...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3768052"
-    },
-    {
-      "source": "naver",
-      "press": "kor.theasian.asia",
-      "date": "2026.11.30",
-      "title": "[고려인 160년③] 조상의 나라에서 “나는 누구인가” 묻는 아이들",
-      "snippet": "차세대 교육과 국제협력의 가능성 등을 연속 기획으로 소개한다. 고려인을 우리가 도와야 할 대상으로만... 고려인들이 많이 거주하는 안산 등의 지역에서는 러시아어만으로도 상당 부분 일상생활이 가능하다. 러시아어...",
-      "url": "http://kor.theasian.asia/archives/423502"
-    },
-    {
-      "source": "naver",
-      "press": "globalepic.co.kr",
-      "date": "2026.11.30",
-      "title": "GH 경기도 주거복지센터, '주거복지사업 아이디어 공모 성과공유회' 열...",
-      "snippet": "안산시는 방충망 교체와 LED 센서등 설치 등 주거환경 개선 사례를 발표했다. 부천시는 청년의 주거 자립을 돕는 실습형 교육을, 시흥시는 노인 가구가 살던 집에서 안전하게 생활할 수 있도록 주거 위험을 진단하고...",
-      "url": "https://www.globalepic.co.kr/view.php?ud=2026113017184074015f69d33b22_29"
-    },
-    {
-      "source": "naver",
-      "press": "siminsori.com",
-      "date": "2026.11.30",
-      "title": "이민근 안산시장, \"청년들의 목소리 정책에 반영할 것\"",
-      "snippet": "한편, 안산시 청년인재상은 ▲일자리ㆍ산업 ▲참여ㆍ권리 ▲문화ㆍ예술ㆍ체육 ▲주거ㆍ복지 ▲교육 등 5개 분야에서 지역사회와 청년정책 발전에 기여한 청년을 발굴해 시상하는 제도다.",
-      "url": "https://www.siminsori.com/news/articleView.html?idxno=402624"
-    },
-    {
-      "source": "naver",
-      "press": "newstown.co.kr",
-      "date": "2026.11.30",
-      "title": "이민근 안산시장, 청년인재상 간담회서 지역 활동 지원 의견 청취",
-      "snippet": "시상 분야는 일자리·산업, 참여·권리, 문화·예술·체육, 주거·복지, 교육 등 5개다. 이민근 안산시장은 \"앞으로도 청년들의 목소리를 정책에 반영하고 청년이 주체적으로 활동할 수 있는 참여 기회를 확대해 나가겠다\"고...",
-      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=723939"
-    },
-    {
-      "source": "naver",
-      "press": "newstown.co.kr",
-      "date": "2026.11.30",
-      "title": "안산시, 성평등 조직문화 개선 과제 100% 이행…장관 표창",
-      "snippet": "기자메모/ 안산시는 성평등을 인사 운영과 인력 지원에 반영하고 직원 교육으로 소통의 기회를 넓혔다. 여성보육과가 추진을 맡고 전 부서가 개선 과제를 이행한 과정은 공정한 기회와 상호 존중을 일하는 방식에...",
-      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=723935"
-    },
-    {
-      "source": "naver",
-      "press": "nspna.com",
-      "date": "2026.11.30",
-      "title": "[생활과건강]GH 경기도 주거복지센터 31개 시·군 설치 완료…상담 접근...",
-      "snippet": "안산시는 방충망 교체와 발광다이오드(LED) 센서등 설치 등 주거환경 개선 사례를 발표했다. 부천시는 청년이 독립생활을 준비할 수 있도록 실습형 주거교육을 진행했으며 시흥시는 노인 가구의 주거 위험을 진단하고...",
-      "url": "https://www.nspna.com/news/?mode=view&newsid=838423"
-    },
-    {
-      "source": "naver",
-      "press": "safetynews.co.kr",
-      "date": "2026.11.30",
-      "title": "안산 재향소방동우회, 시민 안전 캠페인 전개",
-      "snippet": "안산 재향소방동우회는 앞으로도 퇴직 소방공무원들의 현장 경험과 전문성을 활용해 안전교육과 재난 예방 캠페인 등 지역사회 안전을 위한 활동을 확대해 나갈 계획이다. 한편 사단법인 경기도 재향소방동우회는...",
-      "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251871"
-    },
-    {
-      "source": "naver",
-      "press": "siminilbo.co.kr",
-      "date": "2026.11.30",
-      "title": "이민근 안산시장, 청년인재상 수상자들과 청년정책 발전 방안 모색",
-      "snippet": "한편 안산시 청년인재상은 일자리·산업, 참여·권리, 문화·예술·체육, 주거·복지, 교육 등 5개 분야에서 지역사회와 청년정책 발전에 기여한 청년을 발굴해 시상하는 제도다.",
-      "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160263849465219"
-    },
-    {
-      "source": "naver",
-      "press": "siminilbo.co.kr",
-      "date": "2026.11.30",
-      "title": "안산시, 성평등 조직문화 개선 성과 인정…장관 표창 수상",
-      "snippet": "지방자치단체는 안산시를 포함해 2곳이다. 시는 공정한 인사 운영을 위한 양성평등 원칙 반영과 대체인력뱅크 운영, 직원 소통 및 재충전을 위한 소양·문화예술 교육 등을 추진해 왔다. 여성보육과를 중심으로 부서별...",
-      "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160263494924091"
-    },
-    {
-      "source": "naver",
-      "press": "siminilbo.co.kr",
-      "date": "2026.11.30",
-      "title": "안산시, 시민 대상 온라인 판매·마케팅 실무교육 마무리",
-      "snippet": "스마트스토어 운영부터 AI 홍보 콘텐츠 제작까지 실습 올해 5차례 교육에 시민 312명 참여…온라인 판로 역량 강화 ▲ 시민 대상 온라인 판매·마케팅 실무교육 진행 모습 /사진제공=안산시 경기 안산시(시장 이민근)가...",
-      "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160264236648477"
-    },
-    {
-      "source": "naver",
-      "press": "nspna.com",
-      "date": "2026.11.30",
-      "title": "[안산시 정책 브리핑] 안산시, 성평등 조직문화 우수기관 장관 표창…개...",
-      "snippet": "여기에 소양·문화예술 교육을 병행해 직급과 부서를 넘어 구성원 간 소통과 재충전을 뒷받침하는 일터 환경을 마련했다. 성별·직급 불문 공정 기회 보장 이민근 안산시장은 이번 수상이 성평등한 일터를 만들고자 전...",
-      "url": "https://www.nspna.com/news/?mode=view&newsid=838351"
-    },
-    {
-      "source": "naver",
-      "press": "goodnews1.com",
-      "date": "2026.11.30",
-      "title": "두비포, 로힝야 난민 향한 복음과 사랑의 동행 지속",
-      "snippet": "▲방글라데시 로힝야 난민을 섬기며 복음과 교육을 통한 선교사역을 펼쳐온 두비포 '제3회 감사 및 후원의... 안산 베들레헴교회 (손일 목사) 는 올해로 세 번째 난민촌 아웃리치를 진행했다. 난민촌을 방문할 때마다...",
-      "url": "https://www.goodnews1.com/news/articleView.html?idxno=466808"
-    },
-    {
-      "source": "naver",
-      "press": "kmedinfo.co.kr",
-      "date": "2026.11.30",
-      "title": "[11월 30일 병원·의료소식] 국립중앙의료원·명지병원·경희의료원·순...",
-      "snippet": "국립중앙의료원은 임상시뮬레이션을 통한 실전형 교육과 공공의료기관 간 협력체계 구축에 나섰으며... 김연성 인천사랑병원 과장은 중증 대동맥판막 역류를 동반한 감염성 심내막염 증례를, 유민형 안산사랑의병원...",
-      "url": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99239"
-    },
-    {
-      "source": "naver",
-      "press": "biz.heraldcorp.com",
-      "date": "2026.11.30",
-      "title": "GH, ‘주거복지사업 아이디어 공모 성과공유회’ 개최",
-      "snippet": "구체적으로 안산시는 방충망 교체와 LED 센서등 설치 등을 통한 주거환경 개선 사업을, 부천시는 청년의 주거 자립을 돕는 실습형 주거교육 사례를 소개했다. 시흥시는 노인 가구가 살던 곳에서 안전하게 생활할 수...",
-      "url": "https://biz.heraldcorp.com/article/10954333?ref=naver"
-    },
-    {
-      "source": "naver",
-      "press": "enetnews.co.kr",
-      "date": "2026.11.30",
-      "title": "하나님의교회 세계복음선교협회, 전북혁신도시에 새 성전 건립",
-      "snippet": "내부에는 대예배실을 비롯해 교육실과 다목적실 등이 마련돼 예배와 교육, 다양한 모임을 위한 공간으로... 경기 과천·안산·파주와 부산 북구 등에서도 새 성전 공사가 진행 중이며, 국내에서만 30곳이 넘는 교회가...",
-      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=56981"
-    },
-    {
-      "source": "naver",
-      "press": "discoverynews.kr",
-      "date": "2026.11.30",
-      "title": "GH, 지역 맞춤형 주거복지사업 성과 공유",
-      "snippet": "안산시는 방충망 교체와 LED 센서등 설치를 통한 생활환경 개선에 나섰으며, 부천시는 청년들의 독립생활에 필요한 실습형 주거교육을 운영했다. 시흥시는 고령층의 안전사고 예방을 위해 주택 내 위험 요소를 점검하고...",
-      "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1108330"
-    },
-    {
-      "source": "naver",
-      "press": "dailymedi.com",
-      "date": "2026.11.30",
-      "title": "명지병원, 고난도 심혈관질환 치료 경험 공유",
-      "snippet": "﻿﻿한양대 교육협력 명지병원 심장혈관센터(센터장 김기봉)가 지난 27일 오후 소노캄 고양에서 ‘2026... 인천사랑병원 김연성 과장은 심한 대동맥판막 역류를 동반한 감염성 심내막염 증례를, 안산사랑의병원 유민형...",
-      "url": "https://dailymedi.com/news/news_view.php?wr_id=943151"
-    },
-    {
-      "source": "naver",
-      "press": "aflnews.co.kr",
-      "date": "2026.11.30",
-      "title": "주민 건강돌봄과 이어지는 친환경농산물…\"시범사업 필요\"",
-      "snippet": "건강관리를, 안산녹색소비자연대가 참여자 모집과 건강교육을 맡았다. 전체 참여자 197명 가운데 159명이 1차 건강검진을 받았고 81명이 스마트건강앱을 활용했다. 홍윤철 서울드림의원 원장은 1·2차 검진을 모두 받은...",
-      "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332810"
-    },
-    {
-      "source": "naver",
-      "press": "ajunews.com",
-      "date": "2026.11.30",
-      "title": "GH, 경기도 31개 시군 주거복지 협력체계 강화...지역 맞춤형 서비스 확...",
-      "snippet": "안산시는 방충망 교체와 LED 센서등 설치 등을 통한 주거환경 개선사업을 소개했으며 부천시는 청년들이 안정적인 주거생활을 이어갈 수 있도록 자립 역량을 높이는 실습형 주거교육 운영 사례를 발표했다. 시흥시는...",
-      "url": "https://www.ajunews.com/view/20261130154450491"
-    },
-    {
-      "source": "naver",
-      "press": "sportsworldi.com",
-      "date": "2026.11.30",
-      "title": "전북혁신도시에 새 성전 연 하나님의 교회…이웃돕기·헌혈 등 봉사 이...",
-      "snippet": "내부에는 대예배실과 교육실, 다목적실 등을 마련해 예배와 교육, 각종 모임 공간으로 쓸 예정이다.... 경기 과천·안산·파주와 부산 북구 등에서도 공사가 진행 중이며, 국내에서만 30곳이 넘는 교회가 헌당식을 앞두고...",
-      "url": "https://www.sportsworldi.com/newsView/20261130515008"
     },
     {
       "source": "google",
@@ -887,23 +951,7 @@
       "date": "2026.11.30",
       "title": "안산교육지원청, 놀이로 수학을 배우고 배움의 자신감을 키우다",
       "snippet": "안산교육지원청, 놀이로 수학을 배우고 배움의 자신감을 키우다 누리일보",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuNEtZdThKeDBwSjZKRW5DYWRjT09BWVRWdlV4cjhGSncxZWh6YTY4YUZUOEVNV2F1WHJHYXJ1YzZVaWZiSkpST0xoTUdaRV9LYk5uRmhUVU52blBaamxZ?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "경기종합뉴스",
-      "date": "2026.11.30",
-      "title": "신안산대학교, 문종화 특임부총장 \"신임 부총장\"으로 임명!",
-      "snippet": "신안산대학교, 문종화 특임부총장 \"신임 부총장\"으로 임명! 경기종합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwUElwS09oMGhOYkMzNm5rUUM3enE3Z0ZfUHB5SDVZeDVMVVdxTl9NMDE1dzhKa2V3cTNoemZrU25xOFpteXM0ZnFmWUlSbTZ6Mmd5ME5oRGswQUZRQWFmTDNSQlRUVGstWGoyLVFxUDBaNXlI?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "화성저널",
-      "date": "2026.11.30",
-      "title": "안산시, 한양대학교 에리카 영재교육원 2027학년도 신입생 확정",
-      "snippet": "안산시, 한양대학교 에리카 영재교육원 2027학년도 신입생 확정 화성저널",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9na0tsNmhMMU5WNE9FQkozVWFGcnZzTUNLVEhrcFl6R1B5TW9lbkJjU3ZYbWJtMkZlVXJqTlEwZXhSTTQ3MGR5ZmJSRmhubk93TTRqZG1nZmRsV25uN3hRRkZrcF84Zw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzbFNZX3hTXzdodTZIemNVSXlua0VSYTdvamtzOHJ6RW1IRXJOUnlWTHc1VDJITlBDVlZmVnM1UVNCaVVfa2psMWR2ZzNoeW1TbVBOMEtsb2piZ24zdHhVNUxB?oc=5"
     },
     {
       "source": "google",
@@ -912,30 +960,6 @@
       "title": "안산교육지원청, ‘2026 안산 상록수 RAS FESTA 사제동행 배드민턴 축제’ 개최",
       "snippet": "안산교육지원청, ‘2026 안산 상록수 RAS FESTA 사제동행 배드민턴 축제’ 개최 프레시안",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CbUVsZlB4Rk94RWRkTXAwLUFkZjE1cGRld09DZ3pvVTV5YjlwWUJhMllreHNKV1R0NjN1Szg3eVB3VlRwX0R0N1ppcXdMSFdHSjZfcDR6eHJoQVVEWWpnYkNHYU0tMkotX2pn?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "아시아경제",
-      "date": "2026.11.30",
-      "title": "안산시, 한양대 에리카 영재교육원 첫 정규과정 신입생 120명 선발",
-      "snippet": "안산시, 한양대 에리카 영재교육원 첫 정규과정 신입생 120명 선발 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VSUktWVpVSlkyQmtwTjdyZHl2WktLaGV1dmtMcnlzWUgyaHdUZ3o2RXBqWHVWOG1GOFMxeXJNdjUzRDZreWVhcFFWWkNmaXVra2dTVjllT1dqSnBxWng5TQ?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "참좋은뉴스",
-      "date": "2026.11.30",
-      "title": "경기도장애인정보화협회안산시지회, 소속 활동지원사 하반기 보수교육 성황리 개최",
-      "snippet": "경기도장애인정보화협회안산시지회, 소속 활동지원사 하반기 보수교육 성황리 개최 참좋은뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15c1JfZk5zLTIwVllxcjFNOW5OeVVhU3ZpWU81bHJiM3VxOWUyOG8zMzZEV0VWTzBIa2ZmbVFBdTJLdzBHNnN6Vlc4cnplbHhpTkJBVXllMmlKT1VXdWVNNF9RS1Vfdjl4Q1FiR1dkVmo0QjQ?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "경기신문",
-      "date": "2026.11.30",
-      "title": "[새 얼굴] 윤동열 안산대학교 총장…“사랑과 섬김으로 미래 교육 완성”",
-      "snippet": "[새 얼굴] 윤동열 안산대학교 총장…“사랑과 섬김으로 미래 교육 완성” 경기신문",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JRnViV3BzRThJRFo4a2xYVG5VU1hmdngtbVZwbnJNcFg5bVNhVGRXMkNscHlqQnI4R2d5S3IxLUFWejZmNWQ2TVZUd1RtU0ZWREE5NkdfMDhndVBnSEVocXlB?oc=5"
     },
     {
       "source": "google",
@@ -952,14 +976,6 @@
       "title": "안산시, 네이버 스마트스토어 활용 마케팅 교육 개최",
       "snippet": "안산시, 네이버 스마트스토어 활용 마케팅 교육 개최 케이에스피뉴스",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52SmNvMUNaSjNTaUowUGZxUnVtUHpCbFRoa2k0MjhKa3NLWWZ2aDRnLWxxTUN6QnJscjZnYVpCNEJxNU9ua0V4OG96bWVOZElBMEE?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "미디어이슈",
-      "date": "2026.11.29",
-      "title": "안산 피부·네일업 종사자 실무 교육 마무리…수료식 열려",
-      "snippet": "안산 피부·네일업 종사자 실무 교육 마무리…수료식 열려 미디어이슈",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBGOWZsTzJQNFBlOTh5QXVXZUdwbHFNWDFteGtRWVRwRlZyMEp4U1JRcUUzejhDbDlkMkVfeURIX3BwRDBGMk9UMA?oc=5"
     },
     {
       "source": "google",
@@ -1059,14 +1075,6 @@
     },
     {
       "source": "google",
-      "press": "gukjenews.com",
-      "date": "2026.11.25",
-      "title": "안산시, 상록구·단원구에 장애인 친화미용실 5곳씩 지정",
-      "snippet": "안산시, 상록구·단원구에 장애인 친화미용실 5곳씩 지정 gukjenews.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FTEtMcjNwWDFtbjQtQ2FYd0hIZ0YySnowN3JZX3phdXZnUk00WjJua3VBNktrNmxsamRIVUpfY1A4WHdEV2EwbkZ0ZlZlc1l2YV9NUTdJcDVoNjdITHBzMlk1MUVVbUxqRmJ3Mm93?oc=5"
-    },
-    {
-      "source": "google",
       "press": "누리일보",
       "date": "2026.11.25",
       "title": "안산교육지원청, 학교와 지역의 벽을 넘어 진로교육의 길을 잇다",
@@ -1107,27 +1115,11 @@
     },
     {
       "source": "google",
-      "press": "경기평화신문",
+      "press": "뉴스피크",
       "date": "2026.11.24",
-      "title": "장윤정 경기도의원, “찬바람 부는 유리문 뒤 취약 노동자들… 꺼져가는 ‘쉼의 온기’ 다시 지펴야”",
-      "snippet": "장윤정 경기도의원, “찬바람 부는 유리문 뒤 취약 노동자들… 꺼져가는 ‘쉼의 온기’ 다시 지펴야” 경기평화신문",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oRVJucjRwTG9PS1d2NERReVlONkEzaXRoeGFfcEk5NkZLUW1tU2NSZU9rSHlIcTFmbllPVDR3V1BLNzd0aTMwSnJ3?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "천지일보",
-      "date": "2026.11.24",
-      "title": "장윤정 경기도의원 “중소기업 지원사업 일몰 신중해야”… 전통시장 예산 공백도 우려",
-      "snippet": "장윤정 경기도의원 “중소기업 지원사업 일몰 신중해야”… 전통시장 예산 공백도 우려 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mM0loQlBHbXRickFZTDM3ZkxHZXk5N1JyMENHMWYwMm95MEJkY1VLVWotX3VhZld1c1FNVW9BSkdEYnNMcEloYnl0YzRvLXBBQ1BibzhCeUZrVHV2d25ETmUtR25OU2tTU3c?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "경기경제신문",
-      "date": "2026.11.24",
-      "title": "장윤정 경기도의회 의원, “찬바람 부는 유리문 뒤 취약 노동자들… 꺼져가는 ‘쉼의 온기’ 다시 지펴야”",
-      "snippet": "장윤정 경기도의회 의원, “찬바람 부는 유리문 뒤 취약 노동자들… 꺼져가는 ‘쉼의 온기’ 다시 지펴야” 경기경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DX3U3UG1vdGIxYURDVHd1ZXdaRl9SLUtZWWlxUVZiTTVaRFFoa0ZIRHAzTXRaeVFYVW1uSFBBLVNWOF9wMG84a0R3QWlMOTNHdFAzZ2ZpcDI2QkVJMzdvSg?oc=5"
+      "title": "장윤정 경기도의원 “찬바람 부는 유리문 뒤 취약 노동자들, 꺼져가는 ‘쉼의 온기’ 다시 지펴야”",
+      "snippet": "장윤정 경기도의원 “찬바람 부는 유리문 뒤 취약 노동자들, 꺼져가는 ‘쉼의 온기’ 다시 지펴야” 뉴스피크",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtTWtDb0xoa1JpbktEbDBsZDRPYU9tMXhxZ1dCTEhzdjNNbVdHQVVOaGs2YjhTMDBoUW1aT01IeGREWGtKNFFGUHBkQmc1c0FmcEFLb1U1NVhLbXd0eU5yUEN4UkRPNC1h?oc=5"
     },
     {
       "source": "naver",
@@ -1176,14 +1168,6 @@
       "title": "경쟁률은 올랐는데 지원은 종료?…장윤정 경기도의원, '영세 제조기업 공백' 우려",
       "snippet": "경쟁률은 올랐는데 지원은 종료?…장윤정 경기도의원, '영세 제조기업 공백' 우려 전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aeUJUUDhQMjVzbjJkaWR3MzdyY0Q1c3hiMjFaamdiXzMwdWtUQUVXaWFfUUMyRlpyaEZLS3RHa1htWVVMb3FEUjlDRnFpUQ?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "newsq.kr",
-      "date": "2026.11.23",
-      "title": "경기도의회 장윤정 의원, 현장 수요 높은 중소기업 소부장 지원사업 일몰조치는 지극히 신중해야",
-      "snippet": "경기도의회 장윤정 의원, 현장 수요 높은 중소기업 소부장 지원사업 일몰조치는 지극히 신중해야 newsq.kr",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EbmYzaS1JdG9jb2dLYnZJa3FFRllORncteFZjc2Vza2xqbUdrb09GN05malhUbzg3Qklxb0Naam1RbW01OVZRZ2pBaXpaLXM2Rm5vbUhOWFRhUUxtT2tUcnhXckRQQQ?oc=5"
     },
     {
       "source": "google",
@@ -1258,6 +1242,14 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yZ21PeVBtMWhIZ1NjMG14TDdJYVFmUS1HRkxOVTV0bE8tdmRvSFlSMGxfUzQ0RWxoSGU1QXBOT2lKTUhuYnRhQ01FcndQWTgyelRZeUd1Q19lckZBUEpQdGd6bUtNMU0?oc=5"
     },
     {
+      "source": "google",
+      "press": "onulnews.com",
+      "date": "2026.11.17",
+      "title": "장윤정 경기도의원 “공공기관 발주, 도내 기업 참여 기회 넓혀야”",
+      "snippet": "장윤정 경기도의원 “공공기관 발주, 도내 기업 참여 기회 넓혀야” onulnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2WnNiQ0tMYXcwYlhiMldkRFFZZF9vdElVTTJwdENQalRuSWpvM3cwNy1YXzYyamVGVk5oN3dwRFc0MWhRWFpuM0E0aGs5REF5U2N4dmY2ZjY4MU44eXc?oc=5"
+    },
+    {
       "source": "naver",
       "press": "m-economynews.com",
       "date": "2026.11.16",
@@ -1283,11 +1275,11 @@
     },
     {
       "source": "google",
-      "press": "사회적경제뉴스",
+      "press": "mediatoday.asia",
       "date": "2026.11.16",
-      "title": "경기도의회 장윤정 의원·최혜경 의원, 사회혁신경제국·경기도사회적경제원 행정사무감사 소식",
-      "snippet": "경기도의회 장윤정 의원·최혜경 의원, 사회혁신경제국·경기도사회적경제원 행정사무감사 소식 사회적경제뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFAtQXlDMElnd0Uyc2JVX1pacWd5Ulg3Tm1DNFhmVHMtSldFS2d5NEhvWk9JTkNqc2x5Rlc5MWg3WQ?oc=5"
+      "title": "장윤정 경기도의원, “소상공인 보증 골든타임 사수 위해 경기신보 정원 관리 지침 별도 마련해야”",
+      "snippet": "장윤정 경기도의원, “소상공인 보증 골든타임 사수 위해 경기신보 정원 관리 지침 별도 마련해야” mediatoday.asia",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uQzlxU2RiUzFnOU5VbV9sOTVvd3YzbV9tYUEwUjltSEphQzlQT0VKZFNZdmZ6Z0xadUEtTEZpbm4yaE1sWGhra3NR?oc=5"
     },
     {
       "source": "naver",
@@ -1346,14 +1338,6 @@
       "url": "https://www.etoday.co.kr/news/view/2647306"
     },
     {
-      "source": "google",
-      "press": "뉴스파이어",
-      "date": "2026.11.12",
-      "title": "장윤정 경기도의원, 코리아경기도주식회사 사회적약자 기업 우선구매 실적 미달성 및 해당 물품조차 도가 아닌 타지역 기반 업체 과편중 현실 강하게 질타",
-      "snippet": "장윤정 경기도의원, 코리아경기도주식회사 사회적약자 기업 우선구매 실적 미달성 및 해당 물품조차 도가 아닌 타지역 기반 업체 과편중 현실 강하게 질타 뉴스파이어",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5paXYwOWZhT3ZRZkwzLTN6bXVuSFNCbjRmQTBqMTdCNjl6ZEdQVmNrMG9qZDRnVm9LcGgxeXZ6a0RhOUFaV0tRYTVoalRUUFB6RjlQekI4WEFyYkNyR2VmS0hVcHNTcTMwWE9BekVpNA?oc=5"
-    },
-    {
       "source": "naver",
       "press": "kihoilbo.co.kr",
       "date": "2026.11.12",
@@ -1379,11 +1363,11 @@
     },
     {
       "source": "google",
-      "press": "뉴스피크",
+      "press": "천지일보",
       "date": "2026.11.11",
-      "title": "장윤정 경기도의원, 킨텍스 제3전시장 안전관리 강화 및 도내 업체 계약 확대 촉구",
-      "snippet": "장윤정 경기도의원, 킨텍스 제3전시장 안전관리 강화 및 도내 업체 계약 확대 촉구 뉴스피크",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jaUJKNWViMWt2TjJ0Y1BxTURwcmg3cWFmWmY1Mmw3bHdlbk1Ja1EtMFcxanlPTjU2SzM3SVhteFZlQXJSZFVCa1ZuQTZEVHZvSDEyMDNhbE5fa2FnWjNWUmgwUXp6WUpH?oc=5"
+      "title": "장윤정 경기도의원, 킨텍스 대관 취소 자료 불일치 지적… 안전관리·지역업체 계약 확대 촉구",
+      "snippet": "장윤정 경기도의원, 킨텍스 대관 취소 자료 불일치 지적… 안전관리·지역업체 계약 확대 촉구 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PSVpncnU1UFBRMkUzYXRlcHFQOFQ1dW9BeVk2Tm5kYVQwRm1iN2xVNEZfUkFYT2t5WHhyVGtwLS1NZTF4R1pZcTJmNjQxdnFpT0NTOFJhRUpMUWsxR0tINlVXQUVhQlpIMlE?oc=5"
     },
     {
       "source": "google",
@@ -1392,14 +1376,6 @@
       "title": "장윤정 경기도의원, 킨텍스 안전관리·계약 개선 촉구",
       "snippet": "장윤정 경기도의원, 킨텍스 안전관리·계약 개선 촉구 전국매일신문",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxTzZJM09ZUnVGMHRDbHlMeXBnZ2xJNUpBUjM5X2N6U19EWXNOamcxS2lWWXc1Y2lKbDNFV1hVTXNPVWh0WUYyM2dyQm1mekw1dkdTWlRBajltSWxKZ1haQW9qQ2JqeHpyYWR2THZ3?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "천지일보",
-      "date": "2026.11.11",
-      "title": "장윤정 경기도의원, 킨텍스 대관 취소 자료 불일치 지적… 안전관리·지역업체 계약 확대 촉구",
-      "snippet": "장윤정 경기도의원, 킨텍스 대관 취소 자료 불일치 지적… 안전관리·지역업체 계약 확대 촉구 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PSVpncnU1UFBRMkUzYXRlcHFQOFQ1dW9BeVk2Tm5kYVQwRm1iN2xVNEZfUkFYT2t5WHhyVGtwLS1NZTF4R1pZcTJmNjQxdnFpT0NTOFJhRUpMUWsxR0tINlVXQUVhQlpIMlE?oc=5"
     },
     {
       "source": "naver",
@@ -1427,27 +1403,11 @@
     },
     {
       "source": "google",
-      "press": "경인매일",
-      "date": "2026.11.09",
-      "title": "장윤정 경기도의원, 프리랜서 플랫폼 ‘프리웨이’ 등록 68명… 운영 개선 촉구",
-      "snippet": "장윤정 경기도의원, 프리랜서 플랫폼 ‘프리웨이’ 등록 68명… 운영 개선 촉구 경인매일",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YS0RQRjlra0RqckdVVFhnWnFwOXFTaG4tQ0ROZHdsbnJMeTdjNXNOX3duVnh4ZVkybk9lbm5MajJGZlJxVWZwLTB4dTZvVDNkelhpbzc4T0h3b21nUmg3SDBaQnZRYWYy?oc=5"
-    },
-    {
-      "source": "google",
       "press": "안산타임스",
       "date": "2026.11.09",
       "title": "경기도의회 장윤정 의원, 안산 한대앞역상점가 ‘전통시장 혁신모델 구축’ 간담회 개최",
       "snippet": "경기도의회 장윤정 의원, 안산 한대앞역상점가 ‘전통시장 혁신모델 구축’ 간담회 개최 안산타임스",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56dFJwN29ZMDJQaENrLTlvZUExd0ZtZE1iOHVYU0xTRDN2R2Z0VldPeHpzaXBFVmhpZjFYVjl3aGkxR0RGUVQxN0V5a1NPLUhDaE4zbXEzcVptelJzZ0V5LXNab0JpNS05eGp2YjhNVdIBc0FVX3lxTE1Ya0JwcWpjWnNSXzROdmZ6VEczVDZNMnNGakt6aDJ0ZUJhdUdmd3FsV3Y0MGNMWE5jMkgxdG5SSXljd0ppMVEtQl9ROUhOdExiZmVDb3B1aW1kREw3YzNpMW5xSEl4bG9YMlM3cHBPcHByUnM?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "산경일보",
-      "date": "2026.11.08",
-      "title": "장윤정 경기도의원, 도 스테이블코인 사업 ‘부실 운영·행정 낭비’ 지적",
-      "snippet": "장윤정 경기도의원, 도 스테이블코인 사업 ‘부실 운영·행정 낭비’ 지적 산경일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEckFfOFJuNUlydzdHdHpfc2hlb0tCdVd1aE9CYnhUZ2ZDTjdYbVNacEZFMUZ3dkluUEF6RDRiNWJCcHkwcl9tbkllMHpYRHhlUzZjZWJsVG13b2t0WkVrVXNqOWR2ZFFDQkR5R3NRaUI?oc=5"
     },
     {
       "source": "naver",
@@ -1707,14 +1667,6 @@
     },
     {
       "source": "naver",
-      "press": "the-biz.co.kr",
-      "date": "2026.10.29",
-      "title": "장윤정 경기도의원, 안산 기업인 자금난 듣고 보증제도 점검",
-      "snippet": "경기도의회 경제노동위원회 장윤정 부위원장(더민주·안산3)은 이들의 자금 사정과 신용보증 이용 과정의 불편을 듣고 개선 방안을 논의했다. 장 부위원장은 29일 경기신용보증재단 안산지점 일일명예지점장을 맡아 기업인...",
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=730267"
-    },
-    {
-      "source": "naver",
       "press": "donga.com",
       "date": "2026.10.29",
       "title": "“골목상권부터 제조기업까지”…장윤정, 안산 민생금융 현장 점검",
@@ -1771,11 +1723,11 @@
     },
     {
       "source": "naver",
-      "press": "nocutnews.co.kr",
+      "press": "the-biz.co.kr",
       "date": "2026.10.29",
-      "title": "경기신보·장윤정 도의원, 안산 기업인 자금난 해소 방안 모색",
-      "snippet": "경기신용보증재단(이하 경기신보)이 경기도의회 경제노동위원회 장윤정 부위원장(더불어민주당·안산3)과 함께 안산 지역 중소기업·소상공인의 자금난 해소 방안을 모색했다. 경기신보는 29일 장 부위원장을 안산지점...",
-      "url": "https://www.nocutnews.co.kr/news/6599326?utm_source=naver&utm_medium=article&utm_campaign=20261029161347"
+      "title": "장윤정 경기도의원, 안산 기업인 자금난 듣고 보증제도 점검",
+      "snippet": "경기도의회 경제노동위원회 장윤정 부위원장(더민주·안산3)은 이들의 자금 사정과 신용보증 이용 과정의 불편을 듣고 개선 방안을 논의했다. 장 부위원장은 29일 경기신용보증재단 안산지점 일일명예지점장을 맡아 기업인...",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=730267"
     },
     {
       "source": "google",
@@ -1811,14 +1763,6 @@
     },
     {
       "source": "google",
-      "press": "비즈월드",
-      "date": "2026.10.29",
-      "title": "경기신보, 장윤정 일일명예지점장 위촉…안산 기업인과 소통",
-      "snippet": "경기신보, 장윤정 일일명예지점장 위촉…안산 기업인과 소통 비즈월드",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pT0ZTc2QxSzZUbWZNQWZia1VmbWxqcm5mRHBrMjA2QnZsbmpaVkZCSlVLZUdISlo3WlB5SW1fT2VKNUNBNjFHLWtOUC12b1dmNzB6dzRxTEh1Q24zTHg3WkpzLVdXT3E0dGhN?oc=5"
-    },
-    {
-      "source": "google",
       "press": "경기일보",
       "date": "2026.10.29",
       "title": "장윤정 도의회 경노위 부위원장, 경기신보 일일명예지점장…기업 애로 청취",
@@ -1851,11 +1795,11 @@
     },
     {
       "source": "google",
-      "press": "climatepol.com",
+      "press": "의회신문",
       "date": "2026.10.01",
-      "title": "경기도의회 장윤정 의원, 안산사이언스밸리 에이로봇 400억 투자 환영, 로봇산업 생태계 도약 적극 뒷받침할 것",
-      "snippet": "경기도의회 장윤정 의원, 안산사이언스밸리 에이로봇 400억 투자 환영, 로봇산업 생태계 도약 적극 뒷받침할 것 climatepol.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ub1RqcDhWenBqN3pCd1NyWGNvcVI1YXgzRDRQdUFKa09kVGJjQ1lDRTRQUmphQXV6NUtLVVZuR19oRmtXS3pYSjBRRnp4b1RyOExXT3NHLXZaVGFKckZSemJNR25rLVVuUUxCVw?oc=5"
+      "title": "장윤정 도의원, 안산사이언스밸리 에이로봇 400억 투자 환영, 로봇산업 생태계 도약 적극 뒷받침할 것",
+      "snippet": "장윤정 도의원, 안산사이언스밸리 에이로봇 400억 투자 환영, 로봇산업 생태계 도약 적극 뒷받침할 것 의회신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ybzFYaWFnUTlZYzdCNmdzdldmUU9kT1MyT2NVWGNDWm1OVmdkb1owWHdJSDFRdFU4OUdBME56YTR6VlJ3aEFFcTg1RWNLaWZCUUlkUllpVWZGNWhJMHV1THdjVk0zRkHSAWtBVV95cUxQZE43R2dFdWItMFBvRVA2LTVUQjlpZkVId2RZLVFjQlVzWndwWC1CT0pac3lQb0g3RFB3YkFYNHkwcjdJaXJyRnpCMVhVZkZ1aUp0RWF3M3FKR2I4YW02Njc3WFpqQVl0aFFKYw?oc=5"
     },
     {
       "source": "google",
@@ -1875,19 +1819,19 @@
     },
     {
       "source": "google",
-      "press": "경인신문",
-      "date": "2026.09.03",
-      "title": "경기도의회 장윤정 의원, 안산시 태양광 햇빛발전 협동조합 공모사업 추진과정 다시 살펴야",
-      "snippet": "경기도의회 장윤정 의원, 안산시 태양광 햇빛발전 협동조합 공모사업 추진과정 다시 살펴야 경인신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KNncyWmhNS0ZoZUFwTzVDR1FVR09ONUlrbHNoYVNVU3hBZmZqMG5QLS1FNTQ3aWQwUUtuYUdvREZqdmRlZjVDZWxQYTFscUNGYkFtTkVjNWhxVXFFRjBMeENtaDAtS1k?oc=5"
-    },
-    {
-      "source": "google",
       "press": "일간경기",
       "date": "2026.09.03",
       "title": "장윤정 의원,“안산 햇빛발전 협동조합 공모사업 추진과정 다시 살펴야”",
       "snippet": "장윤정 의원,“안산 햇빛발전 협동조합 공모사업 추진과정 다시 살펴야” 일간경기",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yWloyRVA2bkVMbHZ6VnBzNHVpa1lkUlNkSFMzaVRITEZBZUkxdndYSnJOUFdIZmJMd2g0cWQtd193WEdiUzg2RG9kVkxLQVctZDJjYkd1S2pnMHU0dng3R0llbmxyU3Ff?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "경기종합뉴스",
+      "date": "2026.08.27",
+      "title": "한국공인중개사협회안산상록구지회, ‘경기 부동산거래 안전망’ 전문교육 개최… 안전한 거래문화 조성 앞장",
+      "snippet": "한국공인중개사협회안산상록구지회, ‘경기 부동산거래 안전망’ 전문교육 개최… 안전한 거래문화 조성 앞장 경기종합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84cGt6Ymd2dnlkZjNYRmpoUmNpbHhQVzZiX1BOLW05b1AzbV8wazZyTk8zblRfc3E2MTFHWWhWYjk0Wm9mS2N1QXpRNEU0dUJ3ZHo5MGdGaXRZWThtMERiQzNCNElzRklBT0d0NnZGRm9ILTRR?oc=5"
     },
     {
       "source": "google",
