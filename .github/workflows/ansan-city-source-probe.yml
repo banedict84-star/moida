@@ -1,0 +1,15 @@
+name: Ansan City public document probe
+on:
+  push:
+    branches: [ansan-city-source-probe]
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Verify public workbook ZIP signature
+        shell: bash
+        run: |
+          curl --fail --silent --show-error --max-time 30 --max-filesize 5000000 'https://ansan.go.kr/common/file/FileDown.do?file_id=1796979990021T7CF5OFRX821U3GEM7BNEOWS9' -o "$RUNNER_TEMP/city.xlsx"
+          python -c 'import sys,zipfile; z=zipfile.ZipFile(sys.argv[1]); assert "xl/workbook.xml" in z.namelist(); print("Verified XLSX")' "$RUNNER_TEMP/city.xlsx"
