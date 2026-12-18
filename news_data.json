@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18 14:14 UTC",
+  "updated": "2026-12-18 19:10 UTC",
   "items": [
+    {
+      "source": "naver",
+      "press": "topstarnews.net",
+      "date": "2026.12.19",
+      "title": "HS화성, 안산장상 A-12BL 아파트 건설공사 수주",
+      "snippet": "공사 위치는 경기도 안산시 상록구 장상동 일원이다. 계약기간은 2026년 12월 18일 시작해 2029년 12월 3일 종료될 예정으로, 계약(수주)일자는 2026년 12월 18일이다. 계약조건을 보면 계약금과 선급금은 없고...",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304381"
+    },
+    {
+      "source": "naver",
+      "press": "chosun.com",
+      "date": "2026.12.19",
+      "title": "[올해의 스승상] 강용철 경희여중(서울) 교사 외",
+      "snippet": "장진현 한국선진학교(경기 안산시) 교사 36년째 장애 학생 자립 도와 36년째 특수교육 현장을 지키며 장애 학생의 자립과 취업을 도왔다. 학교기업에서 누룽지 생산, 카페 운영 등 실습 기회를 마련해 작업 절차를...",
+      "url": "https://www.chosun.com/national/education/2026/12/19/EP6ICYSHERGCVBXB2KCW4EE4PY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+    },
     {
       "source": "naver",
       "press": "newsclaim.co.kr",
@@ -35,11 +51,11 @@
     },
     {
       "source": "google",
-      "press": "전국매일신문",
+      "press": "더코리아",
       "date": "2026.12.18",
-      "title": "장윤정 경기도의원, 제18회 우수의정대상 수상",
-      "snippet": "장윤정 경기도의원, 제18회 우수의정대상 수상 전국매일신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJcEhmOFBVenYtWG1URHBFVXcyaEZWSFZjZlBXY3gydHU5VW1ybUdwSjhiQ3FsLUZaNThueDExWHN3c1lyTWJ6VFhISjBGOFhwQURWRWFENnpkQ1pZbVNCd3ZmQ2I5ZGJxczB6ZXhB?oc=5"
+      "title": "장윤정 경기도의원, 현장에서 듣고 정책으로 잇다… ‘제18회 우수의정대상’ 수상 > 뉴스",
+      "snippet": "장윤정 경기도의원, 현장에서 듣고 정책으로 잇다… ‘제18회 우수의정대상’ 수상 > 뉴스 더코리아",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnQy03dmg5SHdTUFM0Sm1WWm9XWUZMNFpDVTJ3VDBOa05Zb0RpTm1UXzE5RXY0LTFlU2tmdTlWV0xoNnczVmJDSGF5RQ?oc=5"
     },
     {
       "source": "google",
@@ -51,11 +67,19 @@
     },
     {
       "source": "google",
-      "press": "경기매일",
+      "press": "전국매일신문",
       "date": "2026.12.18",
-      "title": "장윤정 경기도의원, 현장에서 듣고 정책으로 잇다… ‘제18회 우수의정대상’ 수상",
-      "snippet": "장윤정 경기도의원, 현장에서 듣고 정책으로 잇다… ‘제18회 우수의정대상’ 수상 경기매일",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QLUR5OElNQm9yUkVjOFE0WWFILV9veVhicG12Q2VsekVsdUVYV2JHLTh1WE45WjBaYWhodjVjLWFPRWhXV0NlU0U2RWR6X3lpdnExS29jQ3VaR0M3T0EtUmdWbUtlUkU?oc=5"
+      "title": "장윤정 경기도의원, 제18회 우수의정대상 수상",
+      "snippet": "장윤정 경기도의원, 제18회 우수의정대상 수상 전국매일신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJcEhmOFBVenYtWG1URHBFVXcyaEZWSFZjZlBXY3gydHU5VW1ybUdwSjhiQ3FsLUZaNThueDExWHN3c1lyTWJ6VFhISjBGOFhwQURWRWFENnpkQ1pZbVNCd3ZmQ2I5ZGJxczB6ZXhB?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "서울Pn",
+      "date": "2026.12.18",
+      "title": "장윤정 경기도의원, 대한민국시도의회의장협의회 ‘제18회 우수의정대상’ 수상",
+      "snippet": "장윤정 경기도의원, 대한민국시도의회의장협의회 ‘제18회 우수의정대상’ 수상 서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJSFdTcGZnbFFZQVhNaXV0VmdPMGh6X04tLTg2ZmFpQmJwV1lnbGZQS3dMS01oMmhob2FTYVVUUmkzdHhFQnZsQXJpVFNJWEJvMUJCZXd5ajlGeEhBVkxLRWVJVGlsZw?oc=5"
     },
     {
       "source": "naver",
@@ -147,11 +171,27 @@
     },
     {
       "source": "google",
+      "press": "경기in",
+      "date": "2026.12.18",
+      "title": "[인사] 안산시 2026년 12월 18일 지방공무원 승진 임용 대상자",
+      "snippet": "[인사] 안산시 2026년 12월 18일 지방공무원 승진 임용 대상자 경기in",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9hWk9YTVhVYjFtQmhNSWRXclVkbVN3Z1pLbkhiaXpGWkdkWjZjZDQxSjhaaXdPamhhYk14ZW1fTkw5cms?oc=5"
+    },
+    {
+      "source": "google",
       "press": "아시아뉴스통신",
       "date": "2026.12.18",
       "title": "경기도의회 장윤정 의원, 민생경제·노동권 보호 공로 우수의정대상",
       "snippet": "경기도의회 장윤정 의원, 민생경제·노동권 보호 공로 우수의정대상 아시아뉴스통신",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9USmF5azRIU0FwQmV6dmw2MHNBZlpHT1RUWEV1dzJkYjIzSkFFaVhpTVFYaTRoRERfQnVJb2RjNDYwR1pMV0RhOENfT0g5Q2ZJMVZKY2I4alQ0cS02a1B1bGpVeHRGZ2xHamR5SFpxTWpKQ21M?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "newsq.kr",
+      "date": "2026.12.18",
+      "title": "경기도의회 장윤정 의원, 현장에서 듣고 정책으로 잇다... ‘제18회 우수의정대상’ 수상",
+      "snippet": "경기도의회 장윤정 의원, 현장에서 듣고 정책으로 잇다... ‘제18회 우수의정대상’ 수상 newsq.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2bkxxUzdQQjNQeDJRdEFrLUM2Sk9seWtudndNNVROcUR5UEdNSXhpZlpHbmxZbGZUTmI4M0lqd241cEdySWlRbG94NHVNMkZ4OG1kaDdsQ3ozNHAyQl9RcTVfdWg3UQ?oc=5"
     },
     {
       "source": "google",
@@ -355,19 +395,19 @@
     },
     {
       "source": "naver",
-      "press": "shinailbo.co.kr",
-      "date": "2026.12.18",
-      "title": "용혜인 의원, 2026년 의정보고서 발간…입법 성과·안산 지역 활동 담아",
-      "snippet": "안산 지역 활동은 현안해결과 생명안전, 시민주권, 교육돌봄, 생태도시 등 5개 분야로 구분해 수록했다. 선감학원특별법 대표발의와 지역 예산 13억원 확보, 4·16생명안전공원 건립 현장 점검, 작은도서관 폐관 재검토 및...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096820"
-    },
-    {
-      "source": "naver",
       "press": "newstnt.com",
       "date": "2026.12.18",
       "title": "최미금 경기도의원, 가상 체험학습 지원 조례안 본회의 통과",
       "snippet": "학교별 교육환경과 학생 개인의 여건을 고려한 우선 지원을 통해 체험학습 참여 기회의 격차를 줄이겠다는 취지다. 최 의원은 지난 9월 본회의 5분 자유발언을 통해 가상 체험학습의 제도화를 촉구했으며, 안산시진로체험...",
       "url": "https://www.newstnt.com/news/articleView.html?idxno=734885"
+    },
+    {
+      "source": "naver",
+      "press": "shinailbo.co.kr",
+      "date": "2026.12.18",
+      "title": "용혜인 의원, 2026년 의정보고서 발간…입법 성과·안산 지역 활동 담아",
+      "snippet": "안산 지역 활동은 현안해결과 생명안전, 시민주권, 교육돌봄, 생태도시 등 5개 분야로 구분해 수록했다. 선감학원특별법 대표발의와 지역 예산 13억원 확보, 4·16생명안전공원 건립 현장 점검, 작은도서관 폐관 재검토 및...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096820"
     },
     {
       "source": "naver",
@@ -538,14 +578,6 @@
       "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526694"
     },
     {
-      "source": "naver",
-      "press": "megaeconomy.co.kr",
-      "date": "2026.12.18",
-      "title": "반도건설, 건설재해근로자 지원에 10년간 10억원 기부",
-      "snippet": "올해는 근로자 자녀의 교육비 부담을 덜어주기 위한 장학사업도 마련했다. 반도건설은 지난 16일 근로복지공단 안산병원에서 건설재해근로자의 치료비와 생계비 지원을 위해 건설산업사회공헌재단에 1억원을 기탁했다고...",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578929464619"
-    },
-    {
       "source": "google",
       "press": "매일일보",
       "date": "2026.12.18",
@@ -555,11 +587,11 @@
     },
     {
       "source": "google",
-      "press": "경기헤드라인",
+      "press": "미디어투데이",
       "date": "2026.12.18",
       "title": "안산교육지원청, 2026 교육장과 함께 하는 특수교육 학부모 타운홀미팅 개최",
-      "snippet": "안산교육지원청, 2026 교육장과 함께 하는 특수교육 학부모 타운홀미팅 개최 경기헤드라인",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11QU1ROXFGQzJJRFY3WXlVdi1OWlJGNEt2UmhtX3FTdVNOelNWSDEwSnRSanI5azlxZXgzVElSY3RldU9NUjJrMFgwMWIyYW83RDRQTmxvRTZoZ0VkRHFzREU5RUpWMm9Y?oc=5"
+      "snippet": "안산교육지원청, 2026 교육장과 함께 하는 특수교육 학부모 타운홀미팅 개최 미디어투데이",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejFLNm8ycFlOSnhZdkViU3FSaEZVLS1yS3U1T0xYMmVpcDdxUmRHYlJBaHY2RjRtUV9LT2FRaTRESWNLdkw0UEg4R28wZDhkRDVwd1VIR29lSm0tcWEteEwwNUhuWFF0RnRvU2NUbnFNSjlyVkFiT1M4MFFnbXVhLUhXZnFTRzN4T3MyLXF2V3Q5MFJaeUVXdg?oc=5"
     },
     {
       "source": "naver",
@@ -635,19 +667,19 @@
     },
     {
       "source": "naver",
-      "press": "kgnews.co.kr",
-      "date": "2026.12.17",
-      "title": "안전보건공단 경기서부지사, 연말 맞아 지역사회 따뜻한 나눔 실천",
-      "snippet": "건설업 안전한 일터 지킴이 24명, 아동복지시설에 자발적 기부금 전달 안전보건공단 경기서부지사 건설안전부 소속 '안전한 일터 지킴이' 24명이 안산시 상록구 소재 아동복지시설을 방문해 기부금 50만 원을 전달하며...",
-      "url": "https://www.kgnews.co.kr/news/article.html?no=923987"
-    },
-    {
-      "source": "naver",
       "press": "youngnong.co.kr",
       "date": "2026.12.17",
       "title": "사조푸디스트는 식재료, 한라면옥은 조리…안산 복지관 이용 주민에 아...",
       "snippet": "사조푸디스트와 한라면옥, 사단법인 굿에코랩이 지난 10일 경기 안산시 상록구 한라면옥 부곡점에서 아침 식사 나눔 행사를 열었다. 본오종합사회복지관과 부곡종합사회복지관을 이용하는 지역 취약계층에게 식사를...",
       "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72879"
+    },
+    {
+      "source": "naver",
+      "press": "kgnews.co.kr",
+      "date": "2026.12.17",
+      "title": "안전보건공단 경기서부지사, 연말 맞아 지역사회 따뜻한 나눔 실천",
+      "snippet": "건설업 안전한 일터 지킴이 24명, 아동복지시설에 자발적 기부금 전달 안전보건공단 경기서부지사 건설안전부 소속 '안전한 일터 지킴이' 24명이 안산시 상록구 소재 아동복지시설을 방문해 기부금 50만 원을 전달하며...",
+      "url": "https://www.kgnews.co.kr/news/article.html?no=923987"
     },
     {
       "source": "naver",
@@ -728,6 +760,14 @@
       "title": "안산시, 산업단지 환경교육 협력체계 높은 평가…환경교육도시 지정",
       "snippet": "안산시, 산업단지 환경교육 협력체계 높은 평가…환경교육도시 지정 국제뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14c0JzMnpGSF9pN3BINWNQbDFya2xoMmt5X0NoR2JYSWtJTTZ5UE5Dc0ZfNU9FUVdlemxnT3lHUU1oTjQ4NEkxZGp5X3pnWDdRZ3FCa19qRGxLWEd0dnJVMzhrQzhJLWx4Ums1M2Z3?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "이뉴스투데이",
+      "date": "2026.12.17",
+      "title": "안산시, 기후에너지환경부 환경교육도시 지정",
+      "snippet": "안산시, 기후에너지환경부 환경교육도시 지정 이뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XZzQ5dHZLRnhmTWdXSkYwMVVmWnVhdkR4bkZuVV9PdnlsN0xUaHA3aHZuNVkxYzJsS1F0YjlEam92RDZCN05wZnJxSVU4Q1N6azNRWmZiVU1wNHdfb3dsZmtRWnVqTWc3VHdqN0ZqRTnSAXRBVV95cUxNdFZYT2RHamxnZ1g0TDVKRms5UTdHcGtuZTU2eUF1VjY3WWJyRTE0VVZwWDdkTGMtZ2JJWkR3NHhHaXBGVHNkTVBNMU03V2luaS1pV2pDUzNYS1p6ZGxEUVJxcVotOThmQTBldzdIZUstc0NOVg?oc=5"
     },
     {
       "source": "google",
@@ -1027,14 +1067,6 @@
     },
     {
       "source": "google",
-      "press": "아시아뉴스통신",
-      "date": "2026.12.15",
-      "title": "안산 상록구청서 점심 음악회 열린다…합창·현악 3중주 공연",
-      "snippet": "안산 상록구청서 점심 음악회 열린다…합창·현악 3중주 공연 아시아뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqWUY3SWdaWjhaTHh0bDNGX2JneV90elJkb3ZKNFBWY1dUNzFyQXZfQmNmSHV4UWJkZFZyODdRaTh1cmRmWGFrUHgySGFzYTdqOF9nTXlCUTZkYTkxakpXSVUxeE1ZYVJUbzIxWFh5OThGdHRf?oc=5"
-    },
-    {
-      "source": "google",
       "press": "경남포스트",
       "date": "2026.12.15",
       "title": "경기도의회 디지털의정위원회, 내년 정보화 사업 점검",
@@ -1043,11 +1075,11 @@
     },
     {
       "source": "google",
-      "press": "비전21뉴스",
+      "press": "대한민국교육신문",
       "date": "2026.12.15",
       "title": "경기도안산교육지원청, 교원과 학부모가 함께하는 '2026 더(T.H.E.) 특별한 하루, 생각 쉼표 북토크' 개최",
-      "snippet": "경기도안산교육지원청, 교원과 학부모가 함께하는 '2026 더(T.H.E.) 특별한 하루, 생각 쉼표 북토크' 개최 비전21뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XelpjeDhza3VwVmpJYTIwa2x2NG9ZSXMtX2JiMVhkdHBXZ0VlOTdNekNGdjdJbUFISTBnNV9PRHI0LXdRcWZWSlhfZGdPTmhTTjBlYUhmbXZBNFVCS0QwSQ?oc=5"
+      "snippet": "경기도안산교육지원청, 교원과 학부모가 함께하는 '2026 더(T.H.E.) 특별한 하루, 생각 쉼표 북토크' 개최 대한민국교육신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xd3N6UlJielcyeGRWNWFUeHZPZFZkd054a1VGUm5FeHk2RzQ0eV81eWMzU0J6ZERWVDA4c200Z0NJcDQxWFBHNWN3S1JuWkcycXFkX1FvYzRZQnZ4c1BfUjBQcw?oc=5"
     },
     {
       "source": "google",
@@ -1138,6 +1170,14 @@
       "url": "http://www.dailypop.kr/news/articleView.html?idxno=105741"
     },
     {
+      "source": "google",
+      "press": "중부시사신문",
+      "date": "2026.12.14",
+      "title": "안산시 상록구, 점심시간에 만나는 음악의 선율… 런치콘서트 개최",
+      "snippet": "안산시 상록구, 점심시간에 만나는 음악의 선율… 런치콘서트 개최 중부시사신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OQ1EtdnlRcGlhUC05Q0NZRVMyRENSTmVJcVVIRFdPcHRzU052czdhYkxtUTctRTJtbkV0VmdPV2kxLXVReEdmcE5oWkdGTG1mdGFCQXhpTDEtWFJWQW93NDRtSQ?oc=5"
+    },
+    {
       "source": "naver",
       "press": "shinailbo.co.kr",
       "date": "2026.12.13",
@@ -1176,14 +1216,6 @@
       "title": "[병원계 소식] 12월 11일",
       "snippet": "이번 행사는 고려대병원 안암·구로·안산병원 의료사회사업팀과 대한의료사회복지사협회 서울지회... 장윤정 국립암센터 중앙암생존자통합지지센터장은 \"이번 심포지엄은 아시아 각국이 서로 다른 의료 환경 속에서도...",
       "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241543"
-    },
-    {
-      "source": "google",
-      "press": "경기일보",
-      "date": "2026.12.11",
-      "title": "안산서 신호위반 택시, 교차로서 오토바이 충돌…10대 중상·건물 돌진",
-      "snippet": "안산서 신호위반 택시, 교차로서 오토바이 충돌…10대 중상·건물 돌진 경기일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43cS1zdThZS2REZWMyNUVBVWhPU21vemRRUVZTSTRVZDlrZl9MVnlDSGFxcEYzVFg5ZnNidEEyZGJmbGpYY3BqMTduSjNLVmszMlJ4ZDJFOTdwM00?oc=5"
     },
     {
       "source": "naver",
@@ -1347,11 +1379,11 @@
     },
     {
       "source": "google",
-      "press": "성남포커스",
+      "press": "뉴스다",
       "date": "2026.12.03",
       "title": "경기도의회 장윤정 의원, 협력국·지역교육국에 학생 환경·탄소중립교육 공동 추진 제안",
-      "snippet": "경기도의회 장윤정 의원, 협력국·지역교육국에 학생 환경·탄소중립교육 공동 추진 제안 성남포커스",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBGZzNUZ25JV3BJcmlPNGtsRmZNT2o5Si12aExyd0J2bWc4ZmdiUmNfUkI4Y1YySUtFcUM1TndrZ3BPdlE?oc=5"
+      "snippet": "경기도의회 장윤정 의원, 협력국·지역교육국에 학생 환경·탄소중립교육 공동 추진 제안 뉴스다",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBSFhjVlBTc2t1OXBuXzF2Q1I5N2UwTERNN3p5UTZ1OGhTb1Zjc2l5TlB0TlUzaFV0N3hKWm0yVWV3blpQWTIta2pLZHZ3TlpnX0VfdkJLanVLZjRBU2Zz?oc=5"
     },
     {
       "source": "google",
@@ -1456,14 +1488,6 @@
       "title": "장윤정 경기도의원, 마을공동체 활성화 위한 예산·제도적 지원 약속",
       "snippet": "장윤정 경기도의회 경제노동위원회 부위원장이 주민 주도의 마을공동체 활동이 안정적으로 이어질 수 있도록 예산 확보와 제도 정비 과정에서 현장의 목소리를 적극 반영하겠다는 뜻을 밝혔다. 장 의원은 지난 27일 고양...",
       "url": "https://www.kmaeil.com/news/articleView.html?idxno=660287"
-    },
-    {
-      "source": "google",
-      "press": "서프라이즈뉴스",
-      "date": "2026.11.30",
-      "title": "장윤정 경기도의원, 필수 경비 빠진 ‘전략 없는 전략적 미편성’, 대안 없는 예산 운용 우려“",
-      "snippet": "장윤정 경기도의원, 필수 경비 빠진 ‘전략 없는 전략적 미편성’, 대안 없는 예산 운용 우려“ 서프라이즈뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QUGo2UmxqRnBsY0FhTnlCa0ZvNGdyZXo1RThSaEw3UkNIcTd0dHBLdlJzZGMxRmtESHhfcWN1LXVaeGpLYXRibGwzTmp3b1ZSR3dsVkduYkNaaVF4Z3dlOXBCUDlqcTI2YkRWU2J3?oc=5"
     },
     {
       "source": "google",
@@ -1627,14 +1651,6 @@
     },
     {
       "source": "google",
-      "press": "경인신문",
-      "date": "2026.11.23",
-      "title": "경기도의회 장윤정 의원, 현장 수요 높은 중소기업 소부장 지원사업 일몰조치는 지극히 신중해야",
-      "snippet": "경기도의회 장윤정 의원, 현장 수요 높은 중소기업 소부장 지원사업 일몰조치는 지극히 신중해야 경인신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrcXRwU0E5eDdGUE96aHd0T01Kd2JxMTduLVh2cXUyVjlsb1g1MlNocllvdFlCcTdKdmNZaUtVMXhyQlV2RVRIUjY1cldDMmxIR1FEc2JpclJlODd0V2YyZDlyeHhnQnc?oc=5"
-    },
-    {
-      "source": "google",
       "press": "서울경제TV",
       "date": "2026.11.20",
       "title": "시몬스, 경기 안산 상록구에 대형 신규 스토어 ‘안산점’ 오픈",
@@ -1787,11 +1803,11 @@
     },
     {
       "source": "google",
-      "press": "서울Pn",
+      "press": "서울신문",
       "date": "2026.11.06",
       "title": "장윤정 경기도의원, 경기도 스테이블코인 사업 ‘부실 운영·행정 낭비’ 지적",
-      "snippet": "장윤정 경기도의원, 경기도 스테이블코인 사업 ‘부실 운영·행정 낭비’ 지적 서울Pn",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0RVZHBQbVdaMnUxQlY3WWZOclZXVnp4VXlDbGhrWDZuTm81Y2VHRzc0ODZuYm4wckwwNWJULVRlc1UwZ21uU0RyLUY2NmtfUDgxRUo1VlZHckJmZ3RJSHhYbktfT0NyVjFMeXdkaVVLU2psVzRiVVhEWnpvV1Atclo2UHZZbFFaS1VZUzVCTzFrMnlnUGs2c0JWWWQ?oc=5"
+      "snippet": "장윤정 경기도의원, 경기도 스테이블코인 사업 ‘부실 운영·행정 낭비’ 지적 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNDBXNnlzazlwMkdqdWczbTVoOHpZVTYxSG9IUy1Jdy1YRGhJcjg3X2FIaGp4Wmx5b0JVY2NTSmRiUUJZd3g3V0NlcXBzY0pHTkQ2QzhyS3BFYjFRcDVVN2RaTTZIQnJVSnVWUWtIa0d5X01BT19BQ3ZQQjZza280bUpZOGVfUjZUTndtV1BBZkpfMjQ?oc=5"
     },
     {
       "source": "naver",
@@ -1971,14 +1987,6 @@
     },
     {
       "source": "google",
-      "press": "매일일보",
-      "date": "2026.10.29",
-      "title": "장윤정 경기도의회 부위원장, 경기신보 안산지점 일일명예지점장 위촉",
-      "snippet": "장윤정 경기도의회 부위원장, 경기신보 안산지점 일일명예지점장 위촉 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94ZXBlNVhLbFlvRENGMGJUVnFHRmQteU5sUHZqVWlyR0NHbTFYRmJDa3FSMU55czk3Z3dSdmpXWTBvc3Q2RUx3YnVZWjE0YzBtUFlvdzJEUklGRzhpVXBjQzNyYk0?oc=5"
-    },
-    {
-      "source": "google",
       "press": "파이낸셜뉴스",
       "date": "2026.10.29",
       "title": "장윤정 경기도의원, 경기신보 안산지점 일일명예지점장",
@@ -1987,19 +1995,11 @@
     },
     {
       "source": "google",
-      "press": "화성 투데이",
-      "date": "2026.10.07",
-      "title": "장윤정 도의원, 안산사이언스밸리 에이로봇 400억 투자 환영",
-      "snippet": "장윤정 도의원, 안산사이언스밸리 에이로봇 400억 투자 환영 화성 투데이",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE02Qmx5bDhYeENMN25CWERqV25sdWlwSkZVRE42TU9RejBJS05zMXc1NjJoU255aFRIdkVZZlJPcVBsSnRx?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "동아일보",
-      "date": "2026.10.04",
-      "title": "안산 상록구 음식점서 화재…인명피해는 없어",
-      "snippet": "안산 상록구 음식점서 화재…인명피해는 없어 동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JbWgtZTBTS0E1aFR5eWdQVUlfUWtvM1pEQkZieUNVZGY4dW0tZFFhV0RCYzZjTjRvazNYOUdkc1pLdEtEQXVLbTdEeTFBZjdpVHZRUUVtVlI3V0ZsUGU5R3phUDc2ckt4VUJvNHFUcGVCWGFPYnfSAWZBVV95cUxQcDlfa1VSdF9EVUJkd292N2hORWxfd0NfeTZSazNVakVsQW9GVXotU2xCdGdOOFYwdTM5STJKaE55TDZtbXdBYzBoRGFhUUpVTllOX2NYdmJWSkdNOU52TWFjcEZVSEE?oc=5"
+      "press": "매일일보",
+      "date": "2026.10.29",
+      "title": "장윤정 경기도의회 부위원장, 경기신보 안산지점 일일명예지점장 위촉",
+      "snippet": "장윤정 경기도의회 부위원장, 경기신보 안산지점 일일명예지점장 위촉 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94ZXBlNVhLbFlvRENGMGJUVnFHRmQteU5sUHZqVWlyR0NHbTFYRmJDa3FSMU55czk3Z3dSdmpXWTBvc3Q2RUx3YnVZWjE0YzBtUFlvdzJEUklGRzhpVXBjQzNyYk0?oc=5"
     }
   ]
 }
