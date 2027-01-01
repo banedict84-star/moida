@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01 11:41 UTC",
+  "updated": "2027-01-01 20:16 UTC",
   "items": [
+    {
+      "source": "naver",
+      "press": "newsclaim.co.kr",
+      "date": "2027.01.02",
+      "title": "로또 1256회 당첨번호 조회 1등 15명 보너스 행운 28",
+      "snippet": "1만세로 1147) ▲복권명당샘골점(경기 안산시 상록구 본오로 20) ▲수원역로또맛집(경기 수원시 팔달구 덕영대로 907) ▲어쩌면 오늘(경기 수원시 팔달구 경수대로507번길 19) ▲행복한사람들 흥부네(경기...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089493"
+    },
     {
       "source": "naver",
       "press": "m-i.kr",
@@ -149,7 +157,7 @@
       "source": "naver",
       "press": "ekn.kr",
       "date": "2027.01.01",
-      "title": "[2027 정미년 신년사] 한명훈 안산시의회 의장",
+      "title": "[신년사] 한명훈 안산시의회 의장",
       "snippet": "복지 사각지대를 선제적으로 발굴하는 조례 정비와 함께, 교육-문화-체육 인프라를 확충하여 시민 누구나 일상 속에서 품격 있는 삶을 누리는 행복 도시 안산을 구현하겠습니다. 넷째, 원칙 있는 견제와 생산적인 협치로...",
       "url": "https://www.ekn.kr/web/view.php?key=20270101020460437"
     },
@@ -173,7 +181,7 @@
       "source": "naver",
       "press": "ekn.kr",
       "date": "2027.01.01",
-      "title": "[2027 정미년 신년사] 한대희 군포시장",
+      "title": "[신년사] 한대희 군포시장",
       "snippet": "남부기술교육원 부지와 디퍼아울렛 등 도심복합개발사업을 본격 추진하고, 당정동 노후 공업지역의 빠른 혁신으로 도시의 지도를 백지부터 다시 그려 나가겠습니다. 대야미와 의왕-군포-안산 3기 신도시에는 정부의 '선...",
       "url": "https://www.ekn.kr/web/view.php?key=20270101023290416"
     },
@@ -269,14 +277,6 @@
       "source": "naver",
       "press": "newscj.com",
       "date": "2027.01.01",
-      "title": "[2027 신년사] 한명훈 안산시의회 의장 \"시민 체감형 변화와 도약의 원년...",
-      "snippet": "신안산선 연장 등 광역교통망 확충을 위한 의회 차원의 지원도 강화할 계획이다. 어르신과 장애인, 다문화 가족, 아동·청년 등 생애주기별 맞춤형 복지정책을 살피고 복지 사각지대 발굴을 위한 조례 정비와 교육·문화...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3461799"
-    },
-    {
-      "source": "naver",
-      "press": "newscj.com",
-      "date": "2027.01.01",
       "title": "[2027 신년사] 이민근 안산시장, 경제자유구역·안산선 지하화 중심 미래...",
       "snippet": "통해 안산의 새로운 100년을 준비한다. 이 시장은 신년사를 통해 산업·경제, 교육, 교통·도시공간, 안전, 복지, 문화·관광 등 6대 시정 운영 방향을 제시하고 도시 성장의 결실을 시민이 일상에서 체감할 수 있도록...",
       "url": "https://www.newscj.com/news/articleView.html?idxno=3462491"
@@ -288,6 +288,14 @@
       "title": "[2027 신년사] 한대희 군포시장 \"도시 정체 벗고 대전환 실행의 해 만들...",
       "snippet": "남부기술교육원 부지와 디퍼아울렛 등 도심복합개발사업과 당정동 노후 공업지역 혁신도 추진한다. 대야미와 의왕·군포·안산 3기 신도시의 '선 교통, 후 입주' 원칙 이행을 위해 관계기관과 협의를 이어가고 종합병원...",
       "url": "https://www.newscj.com/news/articleView.html?idxno=3461849"
+    },
+    {
+      "source": "naver",
+      "press": "newscj.com",
+      "date": "2027.01.01",
+      "title": "[2027 신년사] 한명훈 안산시의회 의장 \"시민 체감형 변화와 도약의 원년...",
+      "snippet": "신안산선 연장 등 광역교통망 확충을 위한 의회 차원의 지원도 강화할 계획이다. 어르신과 장애인, 다문화 가족, 아동·청년 등 생애주기별 맞춤형 복지정책을 살피고 복지 사각지대 발굴을 위한 조례 정비와 교육·문화...",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3461799"
     },
     {
       "source": "naver",
@@ -333,17 +341,17 @@
       "source": "naver",
       "press": "newspim.com",
       "date": "2027.01.01",
-      "title": "[신년사] 이민근 안산시장 \"성장의 결실은 시민의 일상으로...100년 비전...",
-      "snippet": "반월·시화국가산업단지의 인공지능 전환과 청년창업펀드 운영을 통해 산업의 새로운 활력을 모색하고 있으며, 고려대학교 안산병원 영재교육센터 운영과 한양대학교 ERICA 영재교육원 출범 준비 등으로 미래 인재 양성의...",
-      "url": "https://www.newspim.com/news/view/20261231000442"
+      "title": "[신년사] 한명훈 안산시의장 \"시민 체감형 변화와 도약의 원년\"",
+      "snippet": "복지 사각지대를 선제적으로 발굴하는 조례 정비와 함께, 교육·문화·체육 인프라를 확충하여 시민 누구나 일상 속에서 품격 있는 삶을 누리는 행복 도시 안산을 구현하겠습니다. 넷째, 원칙 있는 견제와 생산적인 협치로...",
+      "url": "https://www.newspim.com/news/view/20261231000675"
     },
     {
       "source": "naver",
       "press": "newspim.com",
       "date": "2027.01.01",
-      "title": "[신년사] 한명훈 안산시의장 \"시민 체감형 변화와 도약의 원년\"",
-      "snippet": "복지 사각지대를 선제적으로 발굴하는 조례 정비와 함께, 교육·문화·체육 인프라를 확충하여 시민 누구나 일상 속에서 품격 있는 삶을 누리는 행복 도시 안산을 구현하겠습니다. 넷째, 원칙 있는 견제와 생산적인 협치로...",
-      "url": "https://www.newspim.com/news/view/20261231000675"
+      "title": "[신년사] 이민근 안산시장 \"성장의 결실은 시민의 일상으로...100년 비전...",
+      "snippet": "반월·시화국가산업단지의 인공지능 전환과 청년창업펀드 운영을 통해 산업의 새로운 활력을 모색하고 있으며, 고려대학교 안산병원 영재교육센터 운영과 한양대학교 ERICA 영재교육원 출범 준비 등으로 미래 인재 양성의...",
+      "url": "https://www.newspim.com/news/view/20261231000442"
     },
     {
       "source": "naver",
@@ -363,14 +371,6 @@
     },
     {
       "source": "google",
-      "press": "뉴스파이어",
-      "date": "2027.01.01",
-      "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
-      "snippet": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원 뉴스파이어",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2bTJwaVVPazRrTGVqRmpBS1I5TVhabmZLMzVaZE45Q3BScFFITDBKMEJqenhNT29DcG56V3ZlQk5RbHI4b1dYWWFDZXlweE5HekFWbFRKa3RfbDROV1Rsam5aTXA2SFZ5LVQ4VUtVUQ?oc=5"
-    },
-    {
-      "source": "google",
       "press": "경기연합신문",
       "date": "2027.01.01",
       "title": "안산시 청년 20명 드론 1종 자격 교육 무료…3월부터",
@@ -379,11 +379,19 @@
     },
     {
       "source": "google",
+      "press": "뉴스다",
+      "date": "2027.01.01",
+      "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
+      "snippet": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원 뉴스다",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OYlVyN3pFcGpPSmkwUXR2akZfMmJYejk2ellEQUdNM1FmdzhVRlRaallIbUZJdjEzUVRfS0FwS29lTUJCZjl5N19IWl9pQk1jQWFMUXZET2pFZU0yUkNR?oc=5"
+    },
+    {
+      "source": "google",
       "press": "우리일보",
       "date": "2027.01.01",
       "title": "안산시, 미취업 청년 20명에 드론 무상 교육",
       "snippet": "안산시, 미취업 청년 20명에 드론 무상 교육 우리일보",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RVnVkWG1DUjYzcC04RDBwSlZZdlBQTDd0YTFHd3NzOUZNZndvb2RxUElrY09STFRXc2t2NXI3M3p5NEhuX3ZtVmloM01vYzFqT0ZxUTR4a2M5MVVvMnRDX2U1UQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IVGZLbjZPQnBqazd1SVAzNl9HRFZyRjgyZkdiNGx5M1lhNG5xWF8ycElpUGFhSlltUWRKZUxwamUwcXBIa3lYVGtYNjNjX2syOEVINTRuaHhLblJjeUJ2WjlpZw?oc=5"
     },
     {
       "source": "naver",
@@ -432,14 +440,6 @@
       "title": "안산시 박종홍 상록구청장 위반건축물 양성화 안내 … 주민 재산권 보호",
       "snippet": "안산시 박종홍 상록구청장 위반건축물 양성화 안내 … 주민 재산권 보호 반월신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTd2daRlMyZ0dxemtjMjROSUtiU3k0SVNvelpfUlF5Vkx3cXd5QXhSb3lOY3I4RGlTLVFoRy1Xa2RhMDVwU0NHN0FaZ2VOcTEzV19ZSjJnR3lES0VpMVJMUHlQbG9QRFk?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "반월신문",
-      "date": "2026.12.31",
-      "title": "안산시 본오3동 바르게살기위원회 어르신 위한 ‘흑염소 나눔’ 경로잔치 개최",
-      "snippet": "안산시 본오3동 바르게살기위원회 어르신 위한 ‘흑염소 나눔’ 경로잔치 개최 반월신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RaXIzclExZFpmY0l0YjBobm15UG5ta3BtVDIwR0lZejRlVHVoaFJ1Q0NoMFRKQnZiN0ZrNmpQTllDYjJpbDVvZ3Jiel82Q2RQTFRqQUVUemNhYk1qMU5QMTd5NndtTFU?oc=5"
     },
     {
       "source": "naver",
@@ -496,14 +496,6 @@
       "title": "[신년사] 이민근 안산시장 \"산업·교육·교통·복지 혁신으로 새로운 100년 준비\"",
       "snippet": "[신년사] 이민근 안산시장 \"산업·교육·교통·복지 혁신으로 새로운 100년 준비\" 프레시안",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41UTB5Q1ZJRzlfczZnY0p1S1FnNzBNbUlMVHJiVWs3N194WFRibHJlVkYxMVlPYi1ZRWM5ZlRmeTdhR1BQRkd6azVodlQ1RmViN1M5Tm10WE80cXotdkNQOElrdWI2ZGRGcUJr?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "필드뉴스",
-      "date": "2026.12.31",
-      "title": "이민근 안산시장, 미래산업 경쟁력 높이고 도시 성장의 결실을 시민 일상으로",
-      "snippet": "이민근 안산시장, 미래산업 경쟁력 높이고 도시 성장의 결실을 시민 일상으로 필드뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RUlBvaW9oY2FoNlRVRjlHUTJlUndETE1qOU1XcDA3UFBHeUo3eWdPMXVnZDRFb2xiaWRQU1ZjOUJhYkpNd19aYjJQeWhxQVFHRFk5blBrXzJRVGFjUk8xekFzaFpWSkZK0gFsQVVfeXFMUFFtdUpOLXZkQ2tjdkFRWnU3aTlBYWFvY19rT1ZCVW1QcGpFOGZiVUVEVE5VcWhuakpvTEdaTHB2b05CQ2NaMm5WYXpTaEtXTWdJU3Z4aDlEaE15UFNvaU83RU9xcy05MDZGVXE4?oc=5"
     },
     {
       "source": "google",
@@ -648,14 +640,6 @@
       "title": "상록구 노인지회 후원금 전달",
       "snippet": "상록구 노인지회 후원금 전달 안산뉴스",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xR0Y1Z3BFMW9KaG9EU2VGVmNNYVI5Y211UWxXczlad0xpU0dTbUl5eWpEdW9hNHJDdDhrY1Qwa2FBa1JXeFdXT1Y0SjQ5MWVIOG9ibW9XVmpmTXlrZzIwTjh1QzB3cWYxSHkzag?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "누리일보",
-      "date": "2026.12.30",
-      "title": "안산시, 상록구노인지회로부터 사랑의 후원금 전달받아",
-      "snippet": "안산시, 상록구노인지회로부터 사랑의 후원금 전달받아 누리일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EbjgyTVJhT3d1LWJNX0JsWTNLZDNxZEk4dnFVRmFoMERJNmVyNkl0TmkwTTJueVpTdWh5X09OVVdSY0hMcE5oVklCTERMbXVEenFnQWlGMXIwZlR1ZkpsUzh3?oc=5"
     },
     {
       "source": "google",
@@ -835,6 +819,14 @@
     },
     {
       "source": "google",
+      "press": "경기평화신문",
+      "date": "2026.12.29",
+      "title": "안산시, 상록구노인지회로부터 사랑의 후원금 전달받아",
+      "snippet": "안산시, 상록구노인지회로부터 사랑의 후원금 전달받아 경기평화신문",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9obk1nZnh6Z1ZtWjBYM0YzancwUFFJTFRVZVVrQ056c1VFamZ0am1PVW1pWEVhVkxtV19YQU5KZXd1NldraUhoMUZn?oc=5"
+    },
+    {
+      "source": "google",
       "press": "안산뉴스",
       "date": "2026.12.29",
       "title": "상록구노인복지관 어르신에게 새 밥솥 전달",
@@ -888,6 +880,14 @@
       "title": "로또 2026년 12월 판매점 1등 57곳·2등 275곳…최다 경기 부엉이로또명...",
       "snippet": "잡화슈퍼: 전북 전주시 덕진구 가리내로 26 [1256회 · 12월 26일] 복권명당샘골점: 경기 안산시 상록구 본오로 20 102호 수원역로또맛집: 경기 수원시 팔달구 덕영대로 907 1층 6호(매산로1가) 어쩌면 오늘: 경기...",
       "url": "https://www.econovill.com/news/articleView.html?idxno=762295"
+    },
+    {
+      "source": "google",
+      "press": "뉴스신",
+      "date": "2026.12.28",
+      "title": "안산교육지원청, 2026년 제2차 지역직업교육협의회 개최",
+      "snippet": "안산교육지원청, 2026년 제2차 지역직업교육협의회 개최 뉴스신",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5paHdSY0hFRGZqQVpwUS04TUhscm5MbEx0ak50WkhKV2hZWFBpUWJqNUdfVkVOT1Z4VnpEQkhUa3QtR1VzNVFtTmJVdkpBRUplb09IUXphdW9sQVY2V2lwWXdoWlR2ZmlIUkJETFdn0gFyQVVfeXFMUHJva0RyTEVzTkxyTVphLS1rZFN1djNlekZGV0J5ZDVadXMycG5LdGVrNkJUaHZtRTBZLWRhYVU5SXBFNDJ1aHA5TVVadlFxcVZzbmpkRzFiSFp3UDNndnBzM1l3b0VLRi1CR2hFWF9uVUJR?oc=5"
     },
     {
       "source": "google",
@@ -995,19 +995,11 @@
     },
     {
       "source": "google",
-      "press": "타임뉴스",
+      "press": "안산뉴스",
       "date": "2026.12.27",
-      "title": "안산교육지원청, 2026년 제2차 지역직업교육협의회 개최",
-      "snippet": "안산교육지원청, 2026년 제2차 지역직업교육협의회 개최 타임뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oZzVkOXNWZUVoalItMXkwVkhVZGRwZlNjVG9BdnNPd3E0b1dxSHZPZENDWlZRVlZNcVpTbzhDVE9aN1I1MmRSVkRHRlFaQXczbWcyNg?oc=5"
-    },
-    {
-      "source": "naver",
-      "press": "newsclaim.co.kr",
-      "date": "2026.12.26",
-      "title": "1256회 로또 1등 당첨번호 조회 '9·10·15·21·23·40' 15게임 각 20억11...",
-      "snippet": "화성시 만세구 3.1만세로 1147 올인, 안산시 상록구 본오로 20 복권명당샘골점, 광주시 경충대로 1014 행복한사람들(흥부네)에서 1등이 한 게임씩 나왔다. 경기 5곳은 모두 자동이다. 대전에서는 서구 계룡로...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088526"
+      "title": "안산교육장 공모로 ‘지종문 관산중 교장’ 선발",
+      "snippet": "안산교육장 공모로 ‘지종문 관산중 교장’ 선발 안산뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qOU5qYW94OHdPam51Y0pqNTE0dUg3Rzl1MzBKU0lHbjRYNWJLX20wVjBLUVd3SGVLTnhIUDdSV2dMTlE5WUwybGlmRmlUWWlQalpXcmcwNy1yNXV2UGU3dUJwWnlEUVVpMFBGUg?oc=5"
     },
     {
       "source": "naver",
@@ -1365,14 +1357,6 @@
       "source": "google",
       "press": "경인종합일보",
       "date": "2026.12.08",
-      "title": "장윤정 경기도의원, 학교 AI 평가 기준·예산 점검",
-      "snippet": "장윤정 경기도의원, 학교 AI 평가 기준·예산 점검 경인종합일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00RHBpQVhZUzUwNkV0MktST0hUZDY0ajRQZW5EamNSZWlaRXhEUW1KSzgyek1ESVFfb0dhY0otRmJhT3dMQkd1QTRWSEdXTWpMd0dHNTA4NlA2LU4wTXdabVJSUmFCOUdZTjlmNWRR0gFyQVVfeXFMTTZPNkFQcUtOT3lIUm9zUzk0ekdpNlgxYmF5NGJQT3JTRkRfOThlN1NQdTgwWFFSaUFvamF2aWtaWW5OMlZJVVhhQ3ZLU0lpUnVoTkY1UmotSkpvemcxWk5TZXVpY1g1bFhNSWJOZmFaNThB?oc=5"
-    },
-    {
-      "source": "google",
-      "press": "경인종합일보",
-      "date": "2026.12.08",
       "title": "경기도의회 장윤정 의원, 학교 평가에서의 AI 부정행위 대응책과 2027년도 예산 반영 계획 요구",
       "snippet": "경기도의회 장윤정 의원, 학교 평가에서의 AI 부정행위 대응책과 2027년도 예산 반영 계획 요구 경인종합일보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xdExmVXBYamg2ZFBBOGViTVpTdjZLVzdqWk1nSkFpMmxsdzRNanNaSXluTXN0ZUV1dGx5RHEyOEhISUduaFVaQjhCbzlyajlqbm11bk1IeWt3M3JsYnk2NUd2MkQtYzJXRDZXNUpB0gFyQVVfeXFMUGYxeHJZZDFiTzFELXo1RGRXUlVJVHNZd0pMS3pScWIwaHFCbjNFR1cyREtaN0lERkRmUDBfcTJsZzdJbnF3RFVfU2RxTkF0LWJBU1kzTkp2aHZicDZOOXA1NTdxQmRUN2gxZzVyc25BZzln?oc=5"
@@ -1576,6 +1560,14 @@
       "title": "경기도의회 장윤정 의원, 필수 경비 빠진 전략 없는 전략적 미편성, 대안 없는 예산 운용 우려",
       "snippet": "경기도의회 장윤정 의원, 필수 경비 빠진 전략 없는 전략적 미편성, 대안 없는 예산 운용 우려 성남포커스",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWpkRUdBSktYTGw4WlAzWllFQWx2RW0zSjY1SzhBWUhKODFkbm5vNXp6WjQzMTlHYjhZZXdqbHpUZWtIcTNGcGx2Tm5vNGNjYWdwRjlBRTdFTkNQZnJLT0RrZnJzQWFycTRsU2JIZ01hZFpidURXd3AyZzRjRkdMSExVZjZuZldqckJSX3lmQmduX1pZSHJoMFZqQzJRcGxxVFNoWEJOSHV6c3JadVZueENGd1pvUUU?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "누리일보",
+      "date": "2026.11.30",
+      "title": "경기도의회 장윤정 의원, 2026 경기마을 민관합동 연찬회 축사, 이웃이 이웃을 구하는 마을공동체, 예산 제도로 든든히 뒷받침할 것",
+      "snippet": "경기도의회 장윤정 의원, 2026 경기마을 민관합동 연찬회 축사, 이웃이 이웃을 구하는 마을공동체, 예산 제도로 든든히 뒷받침할 것 누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUaVh4ZjNWY3VNVmRJazZ5NnlORmlXcVhOZXp4dGZmSDBoakZLZEFTVy14SjVDZzUxSXY0aWp6dTBoblBlZlExVXVuOFo3c1VMU0VrdmlseG5iN0lw?oc=5"
     },
     {
       "source": "naver",
@@ -1802,6 +1794,14 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xbmY1eFZIMjN0Q0I3ZEZKV1g2aVJZbU5LcDViYTd3Wkp5NDliOS1DQUdmUENrUlctYmZURDZMb2N2T1JvZkhZMmc2WTlWbDhsTWfSAVJBVV95cUxPMW5mNXhWSDIzdENCN2RGSldYNmlSWW1OS3A1YmE3d1pKeTQ5YjktQ0FHZlBDa1JXLWJmVEQ2TG9jdk9Sb2ZIWTJnNlk5Vmw4bE1n?oc=5"
     },
     {
+      "source": "google",
+      "press": "서울뉴스통신",
+      "date": "2026.11.09",
+      "title": "장윤정 경기도의원, “경기신용보증재단 정원관리 지침의 유연·경속화 및 지점별 조직·업무분장 재검토 촉구”",
+      "snippet": "장윤정 경기도의원, “경기신용보증재단 정원관리 지침의 유연·경속화 및 지점별 조직·업무분장 재검토 촉구” 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KUElUNDlIRW5iaWNqcHE1Q04zbXROazNRUk82OUdlLXo1Sy1FQ2dVaE5xdmxoelpfMktib1NVUEJvTHhxZlc1bHRHa21XS3NWazVqcGJiVDZLdU4tUjhwQ0VSOU1KU3RKSE9r?oc=5"
+    },
+    {
       "source": "naver",
       "press": "seoul.co.kr",
       "date": "2026.11.09",
@@ -1971,14 +1971,6 @@
     },
     {
       "source": "google",
-      "press": "매일일보",
-      "date": "2026.10.29",
-      "title": "장윤정 경기도의회 부위원장, 경기신보 안산지점 일일명예지점장 위촉",
-      "snippet": "장윤정 경기도의회 부위원장, 경기신보 안산지점 일일명예지점장 위촉 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94ZXBlNVhLbFlvRENGMGJUVnFHRmQteU5sUHZqVWlyR0NHbTFYRmJDa3FSMU55czk3Z3dSdmpXWTBvc3Q2RUx3YnVZWjE0YzBtUFlvdzJEUklGRzhpVXBjQzNyYk0?oc=5"
-    },
-    {
-      "source": "google",
       "press": "문화일보",
       "date": "2026.10.29",
       "title": "경기신보 안산 명예지점장 맡은 장윤정 도의원 “지역경제 어려움 와닿아”",
@@ -1992,6 +1984,14 @@
       "title": "경기신보 안산지점 일일지점장 나선 장윤정 경기도의원…중기·소상공인 애로 청취",
       "snippet": "경기신보 안산지점 일일지점장 나선 장윤정 경기도의원…중기·소상공인 애로 청취 아시아투데이",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40U2RRSkNzU1NZRTE1UW1VcjBJXzdGNl9MTS1uODd6Q25ubFlVMEJsUUZXNDlzcXFwNUhRSE8zSHh5STAtV1owQTR0RF96SnRzNHlWTklrWkptdDQ5Mms2NXdSOHc4NExyQW40UkZB?oc=5"
+    },
+    {
+      "source": "google",
+      "press": "매일일보",
+      "date": "2026.10.29",
+      "title": "장윤정 경기도의회 부위원장, 경기신보 안산지점 일일명예지점장 위촉",
+      "snippet": "장윤정 경기도의회 부위원장, 경기신보 안산지점 일일명예지점장 위촉 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94ZXBlNVhLbFlvRENGMGJUVnFHRmQteU5sUHZqVWlyR0NHbTFYRmJDa3FSMU55czk3Z3dSdmpXWTBvc3Q2RUx3YnVZWjE0YzBtUFlvdzJEUklGRzhpVXBjQzNyYk0?oc=5"
     },
     {
       "source": "google",
